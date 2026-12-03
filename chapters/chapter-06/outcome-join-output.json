@@ -1,0 +1,33 @@
+{
+  "synthetic": true,
+  "cutoff": 14,
+  "eligible_changes": 14,
+  "linked_changes": 13,
+  "valid_deployments": 13,
+  "mature_linked_deployments": 13,
+  "linked_incident_deployments": 2,
+  "missing_review_changes": [
+    "c13"
+  ],
+  "issues": [
+    [
+      "d14",
+      "invalid_change_service_or_time"
+    ]
+  ],
+  "retention": {
+    "1": {
+      "retained": 13,
+      "removed": 0,
+      "unknown": 1,
+      "immature": 0
+    },
+    "7": {
+      "retained": 10,
+      "removed": 2,
+      "unknown": 1,
+      "immature": 1
+    }
+  },
+  "release_authority": false
+}

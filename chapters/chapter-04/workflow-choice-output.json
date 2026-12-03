@@ -1,0 +1,147 @@
+{
+  "synthetic": true,
+  "scores": [
+    {
+      "name": "Engineering intelligence",
+      "frequent": 3,
+      "measurable": 3,
+      "bounded": 3,
+      "owned": 3,
+      "total": 12,
+      "eligible": true
+    },
+    {
+      "name": "Review and test proposals",
+      "frequent": 3,
+      "measurable": 2,
+      "bounded": 2,
+      "owned": 3,
+      "total": 10,
+      "eligible": true
+    },
+    {
+      "name": "Legacy equivalence harness",
+      "frequent": 2,
+      "measurable": 2,
+      "bounded": 2,
+      "owned": 3,
+      "total": 9,
+      "eligible": true
+    },
+    {
+      "name": "Architecture and runbook retrieval",
+      "frequent": 3,
+      "measurable": 2,
+      "bounded": 2,
+      "owned": 2,
+      "total": 9,
+      "eligible": true
+    },
+    {
+      "name": "Autonomous deployment",
+      "frequent": 2,
+      "measurable": 2,
+      "bounded": 0,
+      "owned": 2,
+      "total": 6,
+      "eligible": false
+    },
+    {
+      "name": "Repository-wide rewriting",
+      "frequent": 1,
+      "measurable": 1,
+      "bounded": 0,
+      "owned": 1,
+      "total": 3,
+      "eligible": false
+    },
+    {
+      "name": "Incident remediation",
+      "frequent": 2,
+      "measurable": 1,
+      "bounded": 0,
+      "owned": 2,
+      "total": 5,
+      "eligible": false
+    },
+    {
+      "name": "Requirements drafting",
+      "frequent": 3,
+      "measurable": 1,
+      "bounded": 2,
+      "owned": 2,
+      "total": 8,
+      "eligible": false
+    },
+    {
+      "name": "Dependency upgrades",
+      "frequent": 2,
+      "measurable": 2,
+      "bounded": 2,
+      "owned": 2,
+      "total": 8,
+      "eligible": true
+    },
+    {
+      "name": "Release note synthesis",
+      "frequent": 2,
+      "measurable": 2,
+      "bounded": 3,
+      "owned": 2,
+      "total": 9,
+      "eligible": true
+    },
+    {
+      "name": "Ticket routing",
+      "frequent": 3,
+      "measurable": 2,
+      "bounded": 2,
+      "owned": 1,
+      "total": 8,
+      "eligible": false
+    },
+    {
+      "name": "Enterprise chatbot",
+      "frequent": 3,
+      "measurable": 1,
+      "bounded": 1,
+      "owned": 0,
+      "total": 5,
+      "eligible": false
+    }
+  ],
+  "shortlist": [
+    "Engineering intelligence",
+    "Review and test proposals",
+    "Architecture and runbook retrieval",
+    "Legacy equivalence harness",
+    "Release note synthesis",
+    "Dependency upgrades"
+  ],
+  "baseline": {
+    "status": "descriptive only",
+    "eligible_periods": [
+      "May",
+      "June",
+      "July"
+    ],
+    "flagged": [
+      "August"
+    ],
+    "work_items": 126,
+    "active_hours": 252,
+    "hours_per_item": 2.0,
+    "median_period_volume": 42
+  },
+  "campaign_hours_per_item": 1.0,
+  "before": {
+    "items": 2,
+    "median_elapsed_hours": 60.0,
+    "total_person_hours": 16
+  },
+  "after": {
+    "items": 2,
+    "median_elapsed_hours": 60.0,
+    "total_person_hours": 16
+  }
+}

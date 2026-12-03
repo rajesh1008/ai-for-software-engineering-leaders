@@ -1,0 +1,81 @@
+{
+  "4": {
+    "selected": [
+      "control"
+    ],
+    "value": 0,
+    "build": 10,
+    "review": 4,
+    "cash": 1,
+    "unused": [
+      80,
+      0,
+      7
+    ]
+  },
+  "18": {
+    "selected": [
+      "control",
+      "customer-feature"
+    ],
+    "value": 20,
+    "build": 40,
+    "review": 16,
+    "cash": 3,
+    "unused": [
+      50,
+      2,
+      5
+    ]
+  },
+  "26": {
+    "selected": [
+      "control",
+      "customer-feature",
+      "debt-repair"
+    ],
+    "value": 35,
+    "build": 65,
+    "review": 22,
+    "cash": 4,
+    "unused": [
+      25,
+      4,
+      4
+    ]
+  },
+  "32": {
+    "selected": [
+      "agent-pilot",
+      "control",
+      "debt-repair",
+      "test-foundation"
+    ],
+    "value": 37,
+    "build": 90,
+    "review": 32,
+    "cash": 7,
+    "unused": [
+      0,
+      0,
+      1
+    ]
+  },
+  "40": {
+    "selected": [
+      "agent-pilot",
+      "control",
+      "debt-repair",
+      "test-foundation"
+    ],
+    "value": 37,
+    "build": 90,
+    "review": 32,
+    "cash": 7,
+    "unused": [
+      0,
+      8,
+      1
+    ]
+  }
+}

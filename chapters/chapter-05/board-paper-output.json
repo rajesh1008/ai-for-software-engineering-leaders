@@ -1,0 +1,18 @@
+{
+  "fixture": "synthetic; no actual approvals",
+  "corrected": {
+    "errors": [],
+    "ready_for_human_review": true,
+    "production_authorised": false
+  },
+  "injected": {
+    "errors": [
+      "F-55: status mismatch",
+      "F-REL: scope mismatch",
+      "Q-CYCLE: measure mismatch",
+      "Q-CFR: missing statement"
+    ],
+    "ready_for_human_review": false,
+    "production_authorised": false
+  }
+}

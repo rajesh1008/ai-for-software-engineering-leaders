@@ -1,0 +1,16 @@
+{
+  "shown": 8,
+  "accepted": 6,
+  "mature_accepted": 5,
+  "retained": 2,
+  "reverted": 2,
+  "unknown": 1,
+  "immature": 1,
+  "joined": 3,
+  "unjoined": 2,
+  "acceptance_rate": 0.75,
+  "retention_bounds": [
+    0.4,
+    0.6
+  ]
+}

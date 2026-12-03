@@ -1,0 +1,44 @@
+{
+  "synthetic": true,
+  "model_calls": 0,
+  "first": {
+    "prior_rank": 0,
+    "combined_rank": 1,
+    "prior_isolatable": 0,
+    "combined_isolatable": 0,
+    "reasons": [],
+    "status": "eligible_for_review",
+    "release_authority": false
+  },
+  "second": {
+    "prior_rank": 1,
+    "combined_rank": 2,
+    "prior_isolatable": 0,
+    "combined_isolatable": 0,
+    "reasons": [],
+    "status": "eligible_for_review",
+    "release_authority": false
+  },
+  "third": {
+    "prior_rank": 2,
+    "combined_rank": 3,
+    "prior_isolatable": 0,
+    "combined_isolatable": 1,
+    "reasons": [
+      "singleton_in_span"
+    ],
+    "status": "withhold",
+    "release_authority": false
+  },
+  "missing_history": {
+    "prior_rank": 0,
+    "combined_rank": 1,
+    "prior_isolatable": 0,
+    "combined_isolatable": 0,
+    "reasons": [
+      "history_unverified"
+    ],
+    "status": "withhold",
+    "release_authority": false
+  }
+}

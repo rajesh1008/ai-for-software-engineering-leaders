@@ -1,0 +1,17 @@
+{
+  "synthetic": true,
+  "mapped_fields": 24,
+  "claim_states": {
+    "intelligence:full_readiness": "unknown",
+    "review-test:full_readiness": "withheld",
+    "migration:full_readiness": "withheld",
+    "assistant:full_readiness": "withheld",
+    "intelligence:change_inventory": "eligible_for_review",
+    "intelligence:failure_measurement": "unknown"
+  },
+  "lost_response": "ambiguous",
+  "blind_retry_blocked": true,
+  "final_state": "provider_accepted",
+  "attempts": 1,
+  "recipient_read_proven": false
+}

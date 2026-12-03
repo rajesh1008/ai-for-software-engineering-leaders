@@ -1,0 +1,212 @@
+{
+  "synthetic": true,
+  "counts": {
+    "ready": 18,
+    "unknown": 2,
+    "red": 4
+  },
+  "internal_report": [
+    {
+      "arc": "intelligence",
+      "field": "change_id",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    },
+    {
+      "arc": "intelligence",
+      "field": "review_event",
+      "status": "unknown",
+      "failures": [],
+      "unknown": [
+        "quality"
+      ]
+    },
+    {
+      "arc": "intelligence",
+      "field": "pipeline_run",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    },
+    {
+      "arc": "intelligence",
+      "field": "deployment_id",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    },
+    {
+      "arc": "intelligence",
+      "field": "incident_verdict",
+      "status": "unknown",
+      "failures": [],
+      "unknown": [
+        "missing_observation"
+      ]
+    },
+    {
+      "arc": "intelligence",
+      "field": "telemetry_event",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    },
+    {
+      "arc": "review-test",
+      "field": "candidate_digest",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    },
+    {
+      "arc": "review-test",
+      "field": "required_checks",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    },
+    {
+      "arc": "review-test",
+      "field": "test_receipt",
+      "status": "red",
+      "failures": [
+        "wrong_binding"
+      ],
+      "unknown": []
+    },
+    {
+      "arc": "review-test",
+      "field": "review_decision",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    },
+    {
+      "arc": "review-test",
+      "field": "test_spec_revision",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    },
+    {
+      "arc": "review-test",
+      "field": "target_generation",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    },
+    {
+      "arc": "migration",
+      "field": "legacy_digest",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    },
+    {
+      "arc": "migration",
+      "field": "translated_digest",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    },
+    {
+      "arc": "migration",
+      "field": "fixture_manifest",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    },
+    {
+      "arc": "migration",
+      "field": "tolerance_revision",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    },
+    {
+      "arc": "migration",
+      "field": "comparison_receipt",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    },
+    {
+      "arc": "migration",
+      "field": "scheduler_dependency",
+      "status": "red",
+      "failures": [
+        "stale"
+      ],
+      "unknown": []
+    },
+    {
+      "arc": "assistant",
+      "field": "document_revision",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    },
+    {
+      "arc": "assistant",
+      "field": "entitlement_decision",
+      "status": "red",
+      "failures": [
+        "entitled"
+      ],
+      "unknown": []
+    },
+    {
+      "arc": "assistant",
+      "field": "classification",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    },
+    {
+      "arc": "assistant",
+      "field": "secret_scan",
+      "status": "red",
+      "failures": [
+        "quality"
+      ],
+      "unknown": []
+    },
+    {
+      "arc": "assistant",
+      "field": "index_watermark",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    },
+    {
+      "arc": "assistant",
+      "field": "citation_receipt",
+      "status": "ready",
+      "failures": [],
+      "unknown": []
+    }
+  ],
+  "client_projection": [
+    {
+      "claim_id": "review_readiness",
+      "state": "withheld"
+    },
+    {
+      "claim_id": "migration_readiness",
+      "state": "withheld"
+    },
+    {
+      "claim_id": "assistant_readiness",
+      "state": "withheld"
+    },
+    {
+      "claim_id": "change_inventory_readiness",
+      "state": "eligible_for_review"
+    },
+    {
+      "claim_id": "reliability_readiness",
+      "state": "withheld"
+    }
+  ]
+}

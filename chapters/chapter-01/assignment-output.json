@@ -1,0 +1,30 @@
+{
+  "complete": {
+    "uptake_difference": "1/2",
+    "assignment_difference": "1/10",
+    "lower": "1/10",
+    "upper": "1/10",
+    "conditional_wald_ratio": null
+  },
+  "assumptions_explicit": {
+    "uptake_difference": "1/2",
+    "assignment_difference": "1/10",
+    "lower": "1/10",
+    "upper": "1/10",
+    "conditional_wald_ratio": "1/5"
+  },
+  "unknown_outcomes": {
+    "uptake_difference": "1/2",
+    "assignment_difference": null,
+    "lower": "1/50",
+    "upper": "3/20",
+    "conditional_wald_ratio": null
+  },
+  "no_first_stage": {
+    "uptake_difference": "0",
+    "assignment_difference": "1/10",
+    "lower": "1/10",
+    "upper": "1/10",
+    "conditional_wald_ratio": null
+  }
+}

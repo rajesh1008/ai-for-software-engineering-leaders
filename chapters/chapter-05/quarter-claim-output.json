@@ -1,0 +1,22 @@
+{
+  "baseline": {
+    "prs": 1400,
+    "duration_hours": 140000,
+    "deployments": 7000,
+    "failures": 350
+  },
+  "followup": {
+    "prs": 1400,
+    "duration_hours": 127400,
+    "deployments": 7000,
+    "failures": 497
+  },
+  "mean_hours_baseline": "100",
+  "mean_hours_followup": "91",
+  "cycle_reduction": "9/100",
+  "cfr_baseline": "1/20",
+  "cfr_followup": "71/1000",
+  "cfr_delta": "21/1000",
+  "throughput_effect": null,
+  "causal_effect": null
+}

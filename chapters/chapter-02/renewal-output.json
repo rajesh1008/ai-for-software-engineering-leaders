@@ -1,0 +1,28 @@
+{
+  "ordinary": {
+    "synthetic": true,
+    "net_hours": "50",
+    "gross_opportunity_at_full_use": "5000",
+    "break_even_realisation": "3/5",
+    "feasible_from_capacity_alone": true,
+    "net_positive_capacity_opportunity_less_outlay": [
+      "-1000",
+      "1000"
+    ],
+    "capacity_deficit_hours_excluded_from_valuation": "0",
+    "cash_roi": null
+  },
+  "review_constrained": {
+    "synthetic": true,
+    "net_hours": "20",
+    "gross_opportunity_at_full_use": "2000",
+    "break_even_realisation": "3/2",
+    "feasible_from_capacity_alone": false,
+    "net_positive_capacity_opportunity_less_outlay": [
+      "-2200",
+      "-1400"
+    ],
+    "capacity_deficit_hours_excluded_from_valuation": "0",
+    "cash_roi": null
+  }
+}

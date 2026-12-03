@@ -1,0 +1,222 @@
+{
+  "initial": {
+    "rows": [
+      {
+        "subject": "change_record_owner",
+        "claims": [
+          "delivery team",
+          "platform team"
+        ],
+        "note_ids": [
+          "N2",
+          "N3"
+        ],
+        "status": "contradictory",
+        "value": null,
+        "evidence_id": null,
+        "owner": "VP engineering"
+      },
+      {
+        "subject": "revision_join",
+        "claims": [
+          "current-run join missing"
+        ],
+        "note_ids": [
+          "N4"
+        ],
+        "status": "unverified",
+        "value": null,
+        "evidence_id": null,
+        "owner": "Platform"
+      },
+      {
+        "subject": "permission",
+        "claims": [
+          "read-only investigation"
+        ],
+        "note_ids": [
+          "N6"
+        ],
+        "status": "unverified",
+        "value": null,
+        "evidence_id": null,
+        "owner": "Security"
+      },
+      {
+        "subject": "acceptance",
+        "claims": [
+          "test proposal is not accepted test"
+        ],
+        "note_ids": [
+          "N5"
+        ],
+        "status": "unverified",
+        "value": null,
+        "evidence_id": null,
+        "owner": "Product owner"
+      },
+      {
+        "subject": "benefit",
+        "claims": [
+          "total effort not author effort alone"
+        ],
+        "note_ids": [
+          "N7"
+        ],
+        "status": "unverified",
+        "value": null,
+        "evidence_id": null,
+        "owner": "Finance"
+      }
+    ],
+    "missing_roles": [],
+    "diagnostic_ready": false,
+    "production_authorised": false
+  },
+  "reconciled_fixture": {
+    "rows": [
+      {
+        "subject": "change_record_owner",
+        "claims": [
+          "delivery team",
+          "platform team"
+        ],
+        "note_ids": [
+          "N2",
+          "N3"
+        ],
+        "status": "reviewed fixture",
+        "value": "delivery team",
+        "evidence_id": "fixture-check-1",
+        "owner": "VP engineering"
+      },
+      {
+        "subject": "revision_join",
+        "claims": [
+          "current-run join missing"
+        ],
+        "note_ids": [
+          "N4"
+        ],
+        "status": "reviewed fixture",
+        "value": "revision-specific sample verified",
+        "evidence_id": "fixture-check-2",
+        "owner": "Platform"
+      },
+      {
+        "subject": "permission",
+        "claims": [
+          "read-only investigation"
+        ],
+        "note_ids": [
+          "N6"
+        ],
+        "status": "reviewed fixture",
+        "value": "read-only scope verified",
+        "evidence_id": "fixture-check-3",
+        "owner": "Security"
+      },
+      {
+        "subject": "acceptance",
+        "claims": [
+          "test proposal is not accepted test"
+        ],
+        "note_ids": [
+          "N5"
+        ],
+        "status": "reviewed fixture",
+        "value": "acceptance contract verified",
+        "evidence_id": "fixture-check-4",
+        "owner": "Product owner"
+      },
+      {
+        "subject": "benefit",
+        "claims": [
+          "total effort not author effort alone"
+        ],
+        "note_ids": [
+          "N7"
+        ],
+        "status": "reviewed fixture",
+        "value": "comparator defined",
+        "evidence_id": "fixture-check-5",
+        "owner": "Finance"
+      }
+    ],
+    "missing_roles": [],
+    "diagnostic_ready": true,
+    "production_authorised": false
+  },
+  "missing_role": {
+    "rows": [
+      {
+        "subject": "change_record_owner",
+        "claims": [
+          "delivery team",
+          "platform team"
+        ],
+        "note_ids": [
+          "N2",
+          "N3"
+        ],
+        "status": "reviewed fixture",
+        "value": "delivery team",
+        "evidence_id": "fixture-check-1",
+        "owner": "VP engineering"
+      },
+      {
+        "subject": "revision_join",
+        "claims": [
+          "current-run join missing"
+        ],
+        "note_ids": [
+          "N4"
+        ],
+        "status": "reviewed fixture",
+        "value": "revision-specific sample verified",
+        "evidence_id": "fixture-check-2",
+        "owner": "Platform"
+      },
+      {
+        "subject": "permission",
+        "claims": [
+          "read-only investigation"
+        ],
+        "note_ids": [
+          "N6"
+        ],
+        "status": "reviewed fixture",
+        "value": "read-only scope verified",
+        "evidence_id": "fixture-check-3",
+        "owner": "Security"
+      },
+      {
+        "subject": "acceptance",
+        "claims": [
+          "test proposal is not accepted test"
+        ],
+        "note_ids": [
+          "N5"
+        ],
+        "status": "reviewed fixture",
+        "value": "acceptance contract verified",
+        "evidence_id": "fixture-check-4",
+        "owner": "Product owner"
+      },
+      {
+        "subject": "benefit",
+        "claims": [],
+        "note_ids": [],
+        "status": "missing",
+        "value": null,
+        "evidence_id": null,
+        "owner": "Finance"
+      }
+    ],
+    "missing_roles": [
+      "Finance"
+    ],
+    "diagnostic_ready": false,
+    "production_authorised": false
+  }
+}

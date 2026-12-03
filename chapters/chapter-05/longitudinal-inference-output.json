@@ -1,0 +1,57 @@
+{
+  "cells": [
+    {
+      "cohort": 1,
+      "period": 1,
+      "base": 0,
+      "treated": 1,
+      "controls": 2,
+      "contrast": "2"
+    },
+    {
+      "cohort": 1,
+      "period": 2,
+      "base": 0,
+      "treated": 1,
+      "controls": 1,
+      "contrast": "4"
+    },
+    {
+      "cohort": 1,
+      "period": 3,
+      "base": 0,
+      "treated": 1,
+      "controls": 1,
+      "contrast": "6"
+    },
+    {
+      "cohort": 2,
+      "period": 2,
+      "base": 1,
+      "treated": 1,
+      "controls": 1,
+      "contrast": "2"
+    },
+    {
+      "cohort": 2,
+      "period": 3,
+      "base": 1,
+      "treated": 1,
+      "controls": 1,
+      "contrast": "2"
+    }
+  ],
+  "treated_cell_weighted_contrast": "16/5",
+  "drift_bound_early_period3": [
+    "9/2",
+    "15/2"
+  ],
+  "posterior_probability_above_70_percent": {
+    "(1, 1)": 0.8016185134345596,
+    "(7, 3)": 0.8120444817395571,
+    "(10, 10)": 0.2602812208697402
+  },
+  "e_after_8": 42.94967296,
+  "e_after_16": 0.0281474976710656,
+  "first_crossing_alpha_05": 7
+}

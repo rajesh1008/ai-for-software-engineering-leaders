@@ -1,0 +1,44 @@
+{
+  "synthetic": true,
+  "retain": [
+    0,
+    -24000,
+    -24000,
+    -24000
+  ],
+  "change": [
+    -30000,
+    -14000,
+    -8000,
+    -10000
+  ],
+  "comparisons": {
+    "0": {
+      "delta": "10000",
+      "preference": "change",
+      "eligible_for_owner_decision": false
+    },
+    "1/10": {
+      "delta": "3770000/1331",
+      "preference": "change",
+      "eligible_for_owner_decision": false
+    },
+    "1/5": {
+      "delta": "-66250/27",
+      "preference": "retain",
+      "eligible_for_owner_decision": false
+    }
+  },
+  "delayed": {
+    "delta": "-14930000/1331",
+    "preference": "retain",
+    "eligible_for_owner_decision": false
+  },
+  "unknown_exit": {
+    "delta": null,
+    "preference": "unresolved",
+    "eligible_for_owner_decision": false
+  },
+  "baseline_slots": 75,
+  "expanded_slots": 75
+}

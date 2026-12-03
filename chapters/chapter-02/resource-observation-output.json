@@ -1,0 +1,58 @@
+[
+  {
+    "cutoff": 5,
+    "cohort": 3,
+    "verified": 1,
+    "failed": 1,
+    "pending": 1,
+    "forecast": "3900",
+    "resource_lower": "3440",
+    "resource_upper": null,
+    "cash_lower": "290",
+    "cash_upper": "290",
+    "variance_lower": "-460",
+    "variance_upper": null,
+    "per_verified_lower": "3440",
+    "per_verified_upper": null,
+    "missing": [
+      [
+        "C",
+        "review"
+      ]
+    ]
+  },
+  {
+    "cutoff": 8,
+    "cohort": 3,
+    "verified": 2,
+    "failed": 1,
+    "pending": 0,
+    "forecast": "3900",
+    "resource_lower": "3740",
+    "resource_upper": "4340",
+    "cash_lower": "290",
+    "cash_upper": "290",
+    "variance_lower": "-160",
+    "variance_upper": "440",
+    "per_verified_lower": "1870",
+    "per_verified_upper": "2170",
+    "missing": []
+  },
+  {
+    "cutoff": 9,
+    "cohort": 3,
+    "verified": 2,
+    "failed": 1,
+    "pending": 0,
+    "forecast": "3900",
+    "resource_lower": "4040",
+    "resource_upper": "4040",
+    "cash_lower": "290",
+    "cash_upper": "290",
+    "variance_lower": "140",
+    "variance_upper": "140",
+    "per_verified_lower": "2020",
+    "per_verified_upper": "2020",
+    "missing": []
+  }
+]

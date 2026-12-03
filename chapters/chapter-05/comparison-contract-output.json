@@ -1,0 +1,21 @@
+{
+  "synthetic": true,
+  "effort_reduction": "1/5",
+  "ideal_output_uplift": "1/4",
+  "round_trip": "1/5",
+  "additional_review_effort_reduction": "-1/20",
+  "matched_contract_rejections": [],
+  "missing_quality": [
+    "missing quality"
+  ],
+  "different_output": [
+    "different output"
+  ],
+  "different_population": [
+    "different population"
+  ],
+  "shared_source": [
+    "shared source"
+  ],
+  "causal_or_pooling_approval": false
+}

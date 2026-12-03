@@ -1,0 +1,33 @@
+{
+  "provenance": "synthetic separate stress test",
+  "panel": {
+    "teams": 14,
+    "draws": 4000,
+    "seed": 62,
+    "weighted_delta": -1.1118012422360248,
+    "equal_team_delta": -4.642857142857143,
+    "percentile_range": [
+      -7.016129032258065,
+      3.6930693069306932
+    ],
+    "leave_one_out_range": [
+      -3.13986013986014,
+      -0.4423076923076923
+    ],
+    "causal": false
+  },
+  "bounded_hours": [
+    48.0,
+    96.0
+  ],
+  "uncapped_hours": [
+    48.0,
+    null
+  ],
+  "remediation": [
+    "red",
+    "candidate",
+    "ready",
+    "red"
+  ]
+}

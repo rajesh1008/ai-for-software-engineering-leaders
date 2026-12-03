@@ -1,0 +1,33 @@
+{
+  "isolated_gross_bounds": {
+    "avoidance": [
+      "0",
+      "0"
+    ],
+    "capacity": [
+      "200",
+      "500"
+    ],
+    "cash": [
+      "300",
+      "300"
+    ],
+    "risk": [
+      "0",
+      "0"
+    ]
+  },
+  "incremental_cost": "350",
+  "cash_net_identified_bounds": [
+    "-50",
+    "-50"
+  ],
+  "unknown_benefit_ids": [
+    "legacy-option"
+  ],
+  "scenario_only_ids": [
+    "incident-risk"
+  ],
+  "cash_net_is_partial": true,
+  "blended_net": null
+}

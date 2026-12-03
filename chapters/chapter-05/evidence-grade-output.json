@@ -1,0 +1,163 @@
+{
+  "claims": [
+    {
+      "id": "C01",
+      "source": "survey-A",
+      "grade": "D",
+      "construct": "reported time reduction",
+      "population": "users",
+      "period": "Q1",
+      "comparator": "none",
+      "numerator": 30,
+      "denominator": 60,
+      "fraction": "1/2"
+    },
+    {
+      "id": "C02",
+      "source": "survey-A",
+      "grade": "D",
+      "construct": "reported time reduction",
+      "population": "respondents",
+      "period": "Q1",
+      "comparator": "none",
+      "numerator": 30,
+      "denominator": 100,
+      "fraction": "3/10"
+    },
+    {
+      "id": "C03",
+      "source": "survey-A",
+      "grade": "D",
+      "construct": "regular use",
+      "population": "respondents",
+      "period": "Q1",
+      "comparator": "none",
+      "numerator": 60,
+      "denominator": 100,
+      "fraction": "3/5"
+    },
+    {
+      "id": "C04",
+      "source": "model-B",
+      "grade": "D",
+      "construct": "modelled addressable work",
+      "population": "enterprise model",
+      "period": "year",
+      "comparator": "scenario",
+      "numerator": null,
+      "denominator": null,
+      "fraction": null
+    },
+    {
+      "id": "C05",
+      "source": "case-C",
+      "grade": "C",
+      "construct": "merge rate",
+      "population": "team C",
+      "period": "Q2",
+      "comparator": "none",
+      "numerator": 80,
+      "denominator": 100,
+      "fraction": "4/5"
+    },
+    {
+      "id": "C06",
+      "source": "experiment-D",
+      "grade": "A",
+      "construct": "accepted task rate",
+      "population": "assigned sample",
+      "period": "Q2",
+      "comparator": "random assignment",
+      "numerator": 45,
+      "denominator": 60,
+      "fraction": "3/4"
+    },
+    {
+      "id": "C07",
+      "source": "comparison-E",
+      "grade": "B",
+      "construct": "completed tasks",
+      "population": "matched teams",
+      "period": "Q2",
+      "comparator": "matched controls",
+      "numerator": null,
+      "denominator": null,
+      "fraction": null
+    },
+    {
+      "id": "C08",
+      "source": "slide-F",
+      "grade": "E",
+      "construct": "claimed productivity",
+      "population": "unspecified",
+      "period": "unknown",
+      "comparator": "unknown",
+      "numerator": null,
+      "denominator": null,
+      "fraction": null
+    },
+    {
+      "id": "C09",
+      "source": "invoice-G",
+      "grade": "C",
+      "construct": "licence renewal",
+      "population": "purchased seats",
+      "period": "Q2",
+      "comparator": "none",
+      "numerator": 75,
+      "denominator": 100,
+      "fraction": "3/4"
+    },
+    {
+      "id": "C10",
+      "source": "model-H",
+      "grade": "D",
+      "construct": "modelled profit",
+      "population": "business scenario",
+      "period": "year",
+      "comparator": "scenario",
+      "numerator": null,
+      "denominator": null,
+      "fraction": null
+    },
+    {
+      "id": "C11",
+      "source": "case-I",
+      "grade": "C",
+      "construct": "incident share",
+      "population": "deployed changes",
+      "period": "Q2",
+      "comparator": "none",
+      "numerator": 4,
+      "denominator": 100,
+      "fraction": "1/25"
+    },
+    {
+      "id": "C12",
+      "source": "anecdote-J",
+      "grade": "E",
+      "construct": "reported speed",
+      "population": "single user",
+      "period": "unknown",
+      "comparator": "none",
+      "numerator": null,
+      "denominator": null,
+      "fraction": null
+    }
+  ],
+  "grades": {
+    "A": 1,
+    "B": 1,
+    "C": 3,
+    "D": 5,
+    "E": 2
+  },
+  "unique_sources": 10,
+  "repeated_sources": {
+    "survey-A": [
+      "C01",
+      "C02",
+      "C03"
+    ]
+  }
+}

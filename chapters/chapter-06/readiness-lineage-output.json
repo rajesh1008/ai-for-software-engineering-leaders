@@ -1,0 +1,218 @@
+{
+  "disclosure": {
+    "base": {
+      "reasons": [],
+      "release_authority": false,
+      "status": "eligible_for_review"
+    },
+    "dominant": {
+      "reasons": [
+        "dominant_contributor"
+      ],
+      "release_authority": false,
+      "status": "withhold"
+    },
+    "subset": {
+      "reasons": [
+        "overlaps_prior_release"
+      ],
+      "release_authority": false,
+      "status": "withhold"
+    }
+  },
+  "model_calls": 0,
+  "readiness_history": {
+    "1": {
+      "assistant/evidence": {
+        "reasons": [],
+        "status": "green",
+        "version": "v1"
+      },
+      "assistant/identity": {
+        "reasons": [],
+        "status": "green",
+        "version": "v1"
+      },
+      "intelligence/evidence": {
+        "reasons": [],
+        "status": "green",
+        "version": "v1"
+      },
+      "intelligence/identity": {
+        "reasons": [],
+        "status": "green",
+        "version": "v1"
+      },
+      "migration/evidence": {
+        "reasons": [],
+        "status": "green",
+        "version": "v1"
+      },
+      "migration/identity": {
+        "reasons": [],
+        "status": "green",
+        "version": "v1"
+      },
+      "review-test/evidence": {
+        "reasons": [],
+        "status": "green",
+        "version": "v1"
+      },
+      "review-test/identity": {
+        "reasons": [],
+        "status": "green",
+        "version": "v1"
+      }
+    },
+    "24": {
+      "assistant/evidence": {
+        "reasons": [
+          "freshness"
+        ],
+        "status": "red",
+        "version": "v1"
+      },
+      "assistant/identity": {
+        "reasons": [
+          "freshness"
+        ],
+        "status": "red",
+        "version": "v1"
+      },
+      "intelligence/evidence": {
+        "reasons": [
+          "freshness"
+        ],
+        "status": "red",
+        "version": "v1"
+      },
+      "intelligence/identity": {
+        "reasons": [
+          "freshness"
+        ],
+        "status": "red",
+        "version": "v1"
+      },
+      "migration/evidence": {
+        "reasons": [
+          "freshness"
+        ],
+        "status": "red",
+        "version": "v1"
+      },
+      "migration/identity": {
+        "reasons": [
+          "freshness"
+        ],
+        "status": "red",
+        "version": "v1"
+      },
+      "review-test/evidence": {
+        "reasons": [
+          "freshness"
+        ],
+        "status": "red",
+        "version": "v1"
+      },
+      "review-test/identity": {
+        "reasons": [
+          "freshness"
+        ],
+        "status": "red",
+        "version": "v1"
+      }
+    },
+    "26": {
+      "assistant/evidence": {
+        "reasons": [
+          "entitlement"
+        ],
+        "status": "red",
+        "version": "v2"
+      },
+      "assistant/identity": {
+        "reasons": [],
+        "status": "green",
+        "version": "v2"
+      },
+      "intelligence/evidence": {
+        "reasons": [],
+        "status": "green",
+        "version": "v2"
+      },
+      "intelligence/identity": {
+        "reasons": [],
+        "status": "green",
+        "version": "v2"
+      },
+      "migration/evidence": {
+        "reasons": [],
+        "status": "green",
+        "version": "v2"
+      },
+      "migration/identity": {
+        "reasons": [],
+        "status": "green",
+        "version": "v2"
+      },
+      "review-test/evidence": {
+        "reasons": [],
+        "status": "green",
+        "version": "v2"
+      },
+      "review-test/identity": {
+        "reasons": [
+          "freshness"
+        ],
+        "status": "red",
+        "version": "v2"
+      }
+    }
+  },
+  "synthetic": true,
+  "trace_at_24": {
+    "d1": {
+      "edges": [
+        [
+          "digest-A",
+          "r1"
+        ],
+        [
+          "digest-A",
+          "r2"
+        ],
+        [
+          "digest-B",
+          "r2"
+        ]
+      ],
+      "evidence_complete": false,
+      "issues": [
+        "no_bound_review:digest-A:r2",
+        "no_bound_review:digest-B:r2"
+      ],
+      "release_authority": false
+    }
+  },
+  "trace_at_28": {
+    "d1": {
+      "edges": [
+        [
+          "digest-A",
+          "r1"
+        ],
+        [
+          "digest-A",
+          "r2"
+        ],
+        [
+          "digest-B",
+          "r2"
+        ]
+      ],
+      "evidence_complete": true,
+      "issues": [],
+      "release_authority": false
+    }
+  }
+}

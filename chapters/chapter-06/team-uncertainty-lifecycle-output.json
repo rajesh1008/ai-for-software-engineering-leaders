@@ -1,0 +1,66 @@
+{
+  "provenance": "synthetic; no actual worker data, connector or model calls",
+  "panel": {
+    "teams": 14,
+    "draws": 4000,
+    "seed": 60,
+    "causal": false,
+    "metrics": {
+      "cycle_hours": {
+        "pooled_delta": -9.0,
+        "equal_team_delta": -9.0,
+        "pooled_percentile_interval": [
+          -9.0,
+          -9.0
+        ],
+        "equal_team_percentile_interval": [
+          -9.0,
+          -9.0
+        ]
+      },
+      "review_hours": {
+        "pooled_delta": 4.0,
+        "equal_team_delta": 4.000000000000001,
+        "pooled_percentile_interval": [
+          4.0,
+          4.0000000000000036
+        ],
+        "equal_team_percentile_interval": [
+          4.0,
+          4.000000000000001
+        ]
+      },
+      "rework_rate": {
+        "pooled_delta": 0.03,
+        "equal_team_delta": 0.03,
+        "pooled_percentile_interval": [
+          0.03,
+          0.03
+        ],
+        "equal_team_percentile_interval": [
+          0.03,
+          0.03
+        ]
+      },
+      "failure_rate": {
+        "pooled_delta": 0.02099999999999999,
+        "equal_team_delta": 0.020999999999999998,
+        "pooled_percentile_interval": [
+          0.02042857142857142,
+          0.021571428571428575
+        ],
+        "equal_team_percentile_interval": [
+          0.02042857142857143,
+          0.021571428571428564
+        ]
+      }
+    }
+  },
+  "lifecycle": {
+    "before": "restricted_own_record",
+    "after": "denied",
+    "before_backup_receipt": "pending",
+    "after_backup_receipt": "complete_for_declared_stores",
+    "restore_allowed": false
+  }
+}

@@ -1,0 +1,384 @@
+{
+  "synthetic": true,
+  "portfolio": {
+    "cutoff": 10,
+    "max_age": 3,
+    "inventory": [
+      {
+        "key": "a1",
+        "revision": "r1",
+        "profile": "advisory",
+        "owner": "owner-a1"
+      },
+      {
+        "key": "a2",
+        "revision": "r1",
+        "profile": "advisory",
+        "owner": "owner-a2"
+      },
+      {
+        "key": "a3",
+        "revision": "r1",
+        "profile": "advisory",
+        "owner": "owner-a3"
+      },
+      {
+        "key": "a4",
+        "revision": "r1",
+        "profile": "advisory",
+        "owner": "owner-a4"
+      },
+      {
+        "key": "b1",
+        "revision": "r1",
+        "profile": "bounded_patch",
+        "owner": "owner-b1"
+      },
+      {
+        "key": "b2",
+        "revision": "r1",
+        "profile": "bounded_patch",
+        "owner": "owner-b2"
+      },
+      {
+        "key": "b3",
+        "revision": "r1",
+        "profile": "bounded_patch",
+        "owner": "owner-b3"
+      },
+      {
+        "key": "c1",
+        "revision": "r1",
+        "profile": "consequential",
+        "owner": "owner-c1"
+      },
+      {
+        "key": "c2",
+        "revision": "r1",
+        "profile": "consequential",
+        "owner": "owner-c2"
+      }
+    ],
+    "rows": {
+      "a1": {
+        "profile": "advisory",
+        "state": "eligible",
+        "reason": "paired_concordant",
+        "ratings": [
+          {
+            "workflow": "a1",
+            "revision": "r1",
+            "profile": "advisory",
+            "assessor": "assessor-0",
+            "label": "eligible",
+            "evidence_digest": "f55ff16f66f43360266b95db6f8fec01d76031054306ae4a4b380598f6cfd114",
+            "observed_day": 9
+          },
+          {
+            "workflow": "a1",
+            "revision": "r1",
+            "profile": "advisory",
+            "assessor": "assessor-1",
+            "label": "eligible",
+            "evidence_digest": "f55ff16f66f43360266b95db6f8fec01d76031054306ae4a4b380598f6cfd114",
+            "observed_day": 9
+          }
+        ]
+      },
+      "a2": {
+        "profile": "advisory",
+        "state": "eligible",
+        "reason": "paired_concordant",
+        "ratings": [
+          {
+            "workflow": "a2",
+            "revision": "r1",
+            "profile": "advisory",
+            "assessor": "assessor-0",
+            "label": "eligible",
+            "evidence_digest": "2c3a4249d77070058649dbd822dcaf7957586fce428cfb2ca88b94741eda8b07",
+            "observed_day": 9
+          },
+          {
+            "workflow": "a2",
+            "revision": "r1",
+            "profile": "advisory",
+            "assessor": "assessor-1",
+            "label": "eligible",
+            "evidence_digest": "2c3a4249d77070058649dbd822dcaf7957586fce428cfb2ca88b94741eda8b07",
+            "observed_day": 9
+          }
+        ]
+      },
+      "a3": {
+        "profile": "advisory",
+        "state": "eligible",
+        "reason": "paired_concordant",
+        "ratings": [
+          {
+            "workflow": "a3",
+            "revision": "r1",
+            "profile": "advisory",
+            "assessor": "assessor-0",
+            "label": "eligible",
+            "evidence_digest": "f46dd28a5499d8efef0b8fb8ee1ec1c5a5e407c9381741d576ba8deb4f59ec3f",
+            "observed_day": 9
+          },
+          {
+            "workflow": "a3",
+            "revision": "r1",
+            "profile": "advisory",
+            "assessor": "assessor-1",
+            "label": "eligible",
+            "evidence_digest": "f46dd28a5499d8efef0b8fb8ee1ec1c5a5e407c9381741d576ba8deb4f59ec3f",
+            "observed_day": 9
+          }
+        ]
+      },
+      "a4": {
+        "profile": "advisory",
+        "state": "unknown",
+        "reason": "disagreement",
+        "ratings": [
+          {
+            "workflow": "a4",
+            "revision": "r1",
+            "profile": "advisory",
+            "assessor": "assessor-0",
+            "label": "eligible",
+            "evidence_digest": "4539e4b4889079c2a00afeae0bfc1439840ef2379a1fb81c8ba27361ad476d6b",
+            "observed_day": 9
+          },
+          {
+            "workflow": "a4",
+            "revision": "r1",
+            "profile": "advisory",
+            "assessor": "assessor-1",
+            "label": "blocked",
+            "evidence_digest": "4539e4b4889079c2a00afeae0bfc1439840ef2379a1fb81c8ba27361ad476d6b",
+            "observed_day": 9
+          }
+        ]
+      },
+      "b1": {
+        "profile": "bounded_patch",
+        "state": "eligible",
+        "reason": "paired_concordant",
+        "ratings": [
+          {
+            "workflow": "b1",
+            "revision": "r1",
+            "profile": "bounded_patch",
+            "assessor": "assessor-0",
+            "label": "eligible",
+            "evidence_digest": "7dc96f776c8423e57a2785489a3f9c43fb6e756876d6ad9a9cac4aa4e72ec193",
+            "observed_day": 9
+          },
+          {
+            "workflow": "b1",
+            "revision": "r1",
+            "profile": "bounded_patch",
+            "assessor": "assessor-1",
+            "label": "eligible",
+            "evidence_digest": "7dc96f776c8423e57a2785489a3f9c43fb6e756876d6ad9a9cac4aa4e72ec193",
+            "observed_day": 9
+          }
+        ]
+      },
+      "b2": {
+        "profile": "bounded_patch",
+        "state": "blocked",
+        "reason": "paired_concordant",
+        "ratings": [
+          {
+            "workflow": "b2",
+            "revision": "r1",
+            "profile": "bounded_patch",
+            "assessor": "assessor-0",
+            "label": "blocked",
+            "evidence_digest": "4814d92093ac8a0f4a2163ab87dee509ba306a58f5888be0edcb2fcd0712028b",
+            "observed_day": 9
+          },
+          {
+            "workflow": "b2",
+            "revision": "r1",
+            "profile": "bounded_patch",
+            "assessor": "assessor-1",
+            "label": "blocked",
+            "evidence_digest": "4814d92093ac8a0f4a2163ab87dee509ba306a58f5888be0edcb2fcd0712028b",
+            "observed_day": 9
+          }
+        ]
+      },
+      "b3": {
+        "profile": "bounded_patch",
+        "state": "unknown",
+        "reason": "unassessed",
+        "ratings": []
+      },
+      "c1": {
+        "profile": "consequential",
+        "state": "blocked",
+        "reason": "paired_concordant",
+        "ratings": [
+          {
+            "workflow": "c1",
+            "revision": "r1",
+            "profile": "consequential",
+            "assessor": "assessor-0",
+            "label": "blocked",
+            "evidence_digest": "d0f631ca1ddba8db3bcfcb9e057cdc98d0379f1bee00e75a545147a27dadd982",
+            "observed_day": 9
+          },
+          {
+            "workflow": "c1",
+            "revision": "r1",
+            "profile": "consequential",
+            "assessor": "assessor-1",
+            "label": "blocked",
+            "evidence_digest": "d0f631ca1ddba8db3bcfcb9e057cdc98d0379f1bee00e75a545147a27dadd982",
+            "observed_day": 9
+          }
+        ]
+      },
+      "c2": {
+        "profile": "consequential",
+        "state": "unknown",
+        "reason": "unassessed",
+        "ratings": []
+      }
+    },
+    "snapshot_sha256": "c7ca6e14a480674b50b5f7da3c8aec049bef25ac39e135ce2d46a0009378593a",
+    "strata": {
+      "advisory": {
+        "registered": 4,
+        "eligible": 3,
+        "blocked": 0,
+        "unknown": 1,
+        "resolved_fraction": "3/4",
+        "eligible_lower": "3/4",
+        "eligible_upper": "1",
+        "eligible_among_resolved": "1"
+      },
+      "bounded_patch": {
+        "registered": 3,
+        "eligible": 1,
+        "blocked": 1,
+        "unknown": 1,
+        "resolved_fraction": "2/3",
+        "eligible_lower": "1/3",
+        "eligible_upper": "2/3",
+        "eligible_among_resolved": "1/2"
+      },
+      "consequential": {
+        "registered": 2,
+        "eligible": 0,
+        "blocked": 1,
+        "unknown": 1,
+        "resolved_fraction": "1/2",
+        "eligible_lower": "0",
+        "eligible_upper": "1/2",
+        "eligible_among_resolved": "0"
+      }
+    },
+    "overall": {
+      "registered": 9,
+      "eligible": 4,
+      "blocked": 2,
+      "unknown": 3,
+      "resolved_fraction": "2/3",
+      "eligible_lower": "4/9",
+      "eligible_upper": "7/9",
+      "eligible_among_resolved": "2/3"
+    },
+    "all_registered_eligible_for_review": false,
+    "authorised": false
+  },
+  "calibration": {
+    "n": 6,
+    "matrix": {
+      "eligible": {
+        "eligible": 3,
+        "blocked": 0,
+        "inconclusive": 0
+      },
+      "blocked": {
+        "eligible": 0,
+        "blocked": 1,
+        "inconclusive": 1
+      },
+      "inconclusive": {
+        "eligible": 0,
+        "blocked": 0,
+        "inconclusive": 1
+      }
+    },
+    "reference_counts": {
+      "eligible": 2,
+      "blocked": 3,
+      "inconclusive": 1
+    },
+    "observed_agreement": "5/6",
+    "cohen_kappa": "17/23",
+    "false_eligible": [
+      1,
+      1
+    ],
+    "false_eligible_rate_on_blocked": [
+      "1/3",
+      "1/3"
+    ],
+    "missed_eligible": [
+      0,
+      0
+    ],
+    "missed_eligible_rate": [
+      "0",
+      "0"
+    ]
+  },
+  "proposed_remediation_order": [
+    {
+      "task": "inventory",
+      "owner": "portfolio-owner",
+      "beneficiaries": [
+        "b3",
+        "c2"
+      ],
+      "highest_profile": "consequential"
+    },
+    {
+      "task": "source",
+      "owner": "domain-owner",
+      "beneficiaries": [
+        "b2",
+        "c1"
+      ],
+      "highest_profile": "consequential"
+    },
+    {
+      "task": "recovery",
+      "owner": "platform-owner",
+      "beneficiaries": [
+        "c1"
+      ],
+      "highest_profile": "consequential"
+    },
+    {
+      "task": "oracle",
+      "owner": "assurance-owner",
+      "beneficiaries": [
+        "b2"
+      ],
+      "highest_profile": "bounded_patch"
+    },
+    {
+      "task": "adjudicate",
+      "owner": "assurance-owner",
+      "beneficiaries": [
+        "a4"
+      ],
+      "highest_profile": "advisory"
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+field,definition,owner
+release_id,Unique production release identifier,Release platform
+observation_window,Seven days for teaching fixture only,Reliability lead
+cutoff,2026-11-01 synthetic report cutoff,Data steward
+cohort_assignment,Access or comparison fixed by team,Pilot owner
+link_verdict,Confirmed rejected unresolved with version history,Incident adjudicator
+metric,Confirmed failed mature releases divided by mature releases,Engineering intelligence

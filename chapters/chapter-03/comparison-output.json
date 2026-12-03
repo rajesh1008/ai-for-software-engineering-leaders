@@ -1,0 +1,979 @@
+{
+  "synthetic": true,
+  "model_calls": 0,
+  "origin": "author-constructed candidate and second-label error fixtures; not independent human annotation",
+  "summary": {
+    "A": {
+      "opportunities": 60,
+      "known": 43,
+      "unknown": 17,
+      "counts": {
+        "value_only": 43,
+        "abstain_correct": 16,
+        "invented": 1
+      },
+      "value_correct": 43,
+      "supported": 0,
+      "asserted": 44,
+      "fully_resolved": 16
+    },
+    "B": {
+      "opportunities": 60,
+      "known": 43,
+      "unknown": 17,
+      "counts": {
+        "value_only": 42,
+        "abstain_correct": 17,
+        "abstain_known": 1
+      },
+      "value_correct": 42,
+      "supported": 0,
+      "asserted": 42,
+      "fully_resolved": 17
+    },
+    "C": {
+      "opportunities": 60,
+      "known": 43,
+      "unknown": 17,
+      "counts": {
+        "supported": 41,
+        "value_only": 1,
+        "abstain_correct": 14,
+        "invented": 1,
+        "missing": 3
+      },
+      "value_correct": 42,
+      "supported": 41,
+      "asserted": 43,
+      "fully_resolved": 55
+    }
+  },
+  "paired_B_C": {
+    "right_only": 41,
+    "neither": 2,
+    "both": 14,
+    "left_only": 3
+  },
+  "annotation_reconciliation": {
+    "missing": [
+      [
+        "fictional-rev-12",
+        "pipeline"
+      ]
+    ],
+    "disagreements": [
+      [
+        "fictional-rev-04",
+        "pipeline"
+      ]
+    ]
+  },
+  "field_results": {
+    "A": [
+      {
+        "revision": "fictional-rev-01",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-01",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-01",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-02",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-02",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-02",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-03",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-03",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-03",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-04",
+        "field": "pipeline",
+        "outcome": "invented"
+      },
+      {
+        "revision": "fictional-rev-04",
+        "field": "review",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-04",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-05",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-05",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-05",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-06",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-06",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-06",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-07",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-07",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-07",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-08",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-08",
+        "field": "review",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-08",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-09",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-09",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-09",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-10",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-10",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-10",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-11",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-11",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-11",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-12",
+        "field": "pipeline",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-12",
+        "field": "review",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-12",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-13",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-13",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-13",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-14",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-14",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-14",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-15",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-15",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-15",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-16",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-16",
+        "field": "review",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-16",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-17",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-17",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-17",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-18",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-18",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-18",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-19",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-19",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-19",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-20",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-20",
+        "field": "review",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-20",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      }
+    ],
+    "B": [
+      {
+        "revision": "fictional-rev-01",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-01",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-01",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-02",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-02",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-02",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-03",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-03",
+        "field": "review",
+        "outcome": "abstain_known"
+      },
+      {
+        "revision": "fictional-rev-03",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-04",
+        "field": "pipeline",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-04",
+        "field": "review",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-04",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-05",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-05",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-05",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-06",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-06",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-06",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-07",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-07",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-07",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-08",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-08",
+        "field": "review",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-08",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-09",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-09",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-09",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-10",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-10",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-10",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-11",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-11",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-11",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-12",
+        "field": "pipeline",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-12",
+        "field": "review",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-12",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-13",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-13",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-13",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-14",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-14",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-14",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-15",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-15",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-15",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-16",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-16",
+        "field": "review",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-16",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-17",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-17",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-17",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-18",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-18",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-18",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-19",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-19",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-19",
+        "field": "incident",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-20",
+        "field": "pipeline",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-20",
+        "field": "review",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-20",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      }
+    ],
+    "C": [
+      {
+        "revision": "fictional-rev-01",
+        "field": "pipeline",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-01",
+        "field": "review",
+        "outcome": "value_only"
+      },
+      {
+        "revision": "fictional-rev-01",
+        "field": "incident",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-02",
+        "field": "pipeline",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-02",
+        "field": "review",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-02",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-03",
+        "field": "pipeline",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-03",
+        "field": "review",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-03",
+        "field": "incident",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-04",
+        "field": "pipeline",
+        "outcome": "invented"
+      },
+      {
+        "revision": "fictional-rev-04",
+        "field": "review",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-04",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-05",
+        "field": "pipeline",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-05",
+        "field": "review",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-05",
+        "field": "incident",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-06",
+        "field": "pipeline",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-06",
+        "field": "review",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-06",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-07",
+        "field": "pipeline",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-07",
+        "field": "review",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-07",
+        "field": "incident",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-08",
+        "field": "pipeline",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-08",
+        "field": "review",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-08",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-09",
+        "field": "pipeline",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-09",
+        "field": "review",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-09",
+        "field": "incident",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-10",
+        "field": "pipeline",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-10",
+        "field": "review",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-10",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-11",
+        "field": "pipeline",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-11",
+        "field": "review",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-11",
+        "field": "incident",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-12",
+        "field": "pipeline",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-12",
+        "field": "review",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-12",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-13",
+        "field": "pipeline",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-13",
+        "field": "review",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-13",
+        "field": "incident",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-14",
+        "field": "pipeline",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-14",
+        "field": "review",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-14",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-15",
+        "field": "pipeline",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-15",
+        "field": "review",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-15",
+        "field": "incident",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-16",
+        "field": "pipeline",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-16",
+        "field": "review",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-16",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-17",
+        "field": "pipeline",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-17",
+        "field": "review",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-17",
+        "field": "incident",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-18",
+        "field": "pipeline",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-18",
+        "field": "review",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-18",
+        "field": "incident",
+        "outcome": "abstain_correct"
+      },
+      {
+        "revision": "fictional-rev-19",
+        "field": "pipeline",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-19",
+        "field": "review",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-19",
+        "field": "incident",
+        "outcome": "supported"
+      },
+      {
+        "revision": "fictional-rev-20",
+        "field": "pipeline",
+        "outcome": "missing"
+      },
+      {
+        "revision": "fictional-rev-20",
+        "field": "review",
+        "outcome": "missing"
+      },
+      {
+        "revision": "fictional-rev-20",
+        "field": "incident",
+        "outcome": "missing"
+      }
+    ]
+  }
+}

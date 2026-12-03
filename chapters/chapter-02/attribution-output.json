@@ -1,0 +1,59 @@
+{
+  "synthetic": true,
+  "joint_only": {
+    "cell_counts": {
+      "00": 1,
+      "01": 0,
+      "10": 0,
+      "11": 1
+    },
+    "cell_missing_outcomes": {
+      "00": 0,
+      "01": 0,
+      "10": 0,
+      "11": 0
+    },
+    "cell_cost_means": {
+      "00": "1200",
+      "01": null,
+      "10": null,
+      "11": "700"
+    },
+    "joint_cost_reduction": "500",
+    "component_contrasts": null,
+    "causal_claim_authorised": false,
+    "status": "incomplete_cells"
+  },
+  "complete_factorial": {
+    "cell_counts": {
+      "00": 1,
+      "01": 1,
+      "10": 1,
+      "11": 1
+    },
+    "cell_missing_outcomes": {
+      "00": 0,
+      "01": 0,
+      "10": 0,
+      "11": 0
+    },
+    "cell_cost_means": {
+      "00": "1200",
+      "01": "1100",
+      "10": "1000",
+      "11": "700"
+    },
+    "joint_cost_reduction": "500",
+    "component_contrasts": {
+      "ai_without_pr_policy": "200",
+      "ai_with_pr_policy": "400",
+      "pr_policy_without_ai": "100",
+      "pr_policy_with_ai": "300",
+      "interaction_on_cost_reduction_scale": "200",
+      "ai_equal_weight_contrast": "300",
+      "pr_equal_weight_contrast": "200"
+    },
+    "causal_claim_authorised": false,
+    "status": "conditional_on_external_design_review"
+  }
+}

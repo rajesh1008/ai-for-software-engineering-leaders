@@ -1,0 +1,32 @@
+{
+  "synthetic_only": true,
+  "routine_mix": {
+    "baseline": 1000,
+    "gross": "135",
+    "net": "55",
+    "net_fraction": "11/200"
+  },
+  "difficult_mix": {
+    "baseline": 1000,
+    "gross": "-5",
+    "net": "-85",
+    "net_fraction": "-17/200"
+  },
+  "adverse_mix": {
+    "baseline": 1000,
+    "gross": "85",
+    "net": "-15",
+    "net_fraction": "-3/200"
+  },
+  "ledger_example": {
+    "id": "F-55",
+    "revision": 1,
+    "organisation": "Harrowgate",
+    "contract": "throughput-v1",
+    "configuration": "tool-v1",
+    "status": "local_test",
+    "disposition": "inconclusive",
+    "cutoff": "2026-02-28"
+  },
+  "external_promotion_rejected": "external evidence cannot establish local status"
+}

@@ -1,0 +1,25 @@
+arc,field,source,freshness,quality_predicate,entitlement,lineage,accountable_role
+intelligence,change_id,issue tracker,2h,unique accepted work identity,restricted analyst,change revision bridge,issue steward
+intelligence,review_event,repository,2h,known review identity and decision,restricted analyst,review to revision,repository owner
+intelligence,pipeline_run,CI,2h,terminal state and exact revision,restricted analyst,run to revision,CI owner
+intelligence,deployment_id,CD,2h,unique service deployment,restricted analyst,deployment to artefact,release steward
+intelligence,incident_verdict,incident ledger,24h,adjudicated service link,restricted reliability,incident to deployment,reliability lead
+intelligence,telemetry_event,gateway,24h,deduplicated event and feature,restricted aggregate service,event to authorised change,gateway owner
+review-test,candidate_digest,repository,exact candidate,digest matches candidate,gate service,candidate to base,repo owner
+review-test,required_checks,policy registry,current policy,complete required set,gate service,policy to candidate type,control owner
+review-test,test_receipt,CI,exact candidate,required tests terminal and valid,gate service,receipt to digest,CI owner
+review-test,review_decision,review system,exact candidate,verified decision authority,gate service,decision to revision,review owner
+review-test,test_spec_revision,spec registry,exact candidate,approved specification,test service,spec to candidate scope,product owner
+review-test,target_generation,merge queue,transaction bound,current target identity,gate service,queue to target,repo owner
+migration,legacy_digest,legacy build,exact comparison,verified executable,migration service,source to build,legacy custodian
+migration,translated_digest,candidate build,exact comparison,verified executable,migration service,source to build,migration owner
+migration,fixture_manifest,harness,exact comparison,approved safe fixtures,harness service,manifest to run,test steward
+migration,tolerance_revision,policy registry,exact comparison,approved tolerance scope,harness service,policy to oracle,domain owner
+migration,comparison_receipt,harness,exact comparison,complete result and exceptions,migration service,receipt to both digests,test steward
+migration,scheduler_dependency,batch scheduler,24h,approved dependency inventory,migration service,job to executable,scheduler owner
+assistant,document_revision,registry,2h,approved current revision,authorised reader,index to source digest,document custodian
+assistant,entitlement_decision,identity service,request bound,reader purpose allowed,retrieval service,decision to request,access owner
+assistant,classification,registry,request bound,current disclosure class,retrieval service,classification to revision,data steward
+assistant,secret_scan,approved scanner,exact revision,no disallowed material,retrieval service,scan to source digest,security owner
+assistant,index_watermark,retrieval index,2h,approved source ingested,retrieval service,chunk to revision,index owner
+assistant,citation_receipt,retrieval service,request bound,exact source trace,authorised reader,citation to approved chunk,retrieval owner

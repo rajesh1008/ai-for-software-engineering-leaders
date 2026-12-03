@@ -1,0 +1,77 @@
+{
+  "synthetic": true,
+  "model_calls": 0,
+  "os_isolation_tested": false,
+  "acceptance": {
+    "inclusive": {
+      "candidate": "1c995d16d41f53e547d08f57e62e5eebbc21c35a9b03bc359b0da6d78e434813",
+      "contract": "RET-7/acceptance-v1",
+      "profile_generation": 8,
+      "profile_image": "fixture-image-id",
+      "cases": 8,
+      "failures": [],
+      "verdict": "pass",
+      "independent_expected_fixture": true
+    },
+    "exclusive": {
+      "candidate": "0259ba67ec90ceae9cccef69a07837d07cb2f15243480a8c55cf760aa79ecd67",
+      "contract": "RET-7/acceptance-v1",
+      "profile_generation": 8,
+      "profile_image": "fixture-image-id",
+      "cases": 8,
+      "failures": [
+        {
+          "case": 30,
+          "expected": "eligible",
+          "actual": "expired"
+        }
+      ],
+      "verdict": "fail",
+      "independent_expected_fixture": true
+    },
+    "always_allow": {
+      "candidate": "36b3d1297b7a63bf3f08538a8bd15f1204aeb5cff10a44c4862c56bf1c501199",
+      "contract": "RET-7/acceptance-v1",
+      "profile_generation": 8,
+      "profile_image": "fixture-image-id",
+      "cases": 8,
+      "failures": [
+        {
+          "case": 31,
+          "expected": "expired",
+          "actual": "eligible"
+        },
+        {
+          "case": 60,
+          "expected": "expired",
+          "actual": "eligible"
+        }
+      ],
+      "verdict": "fail",
+      "independent_expected_fixture": true
+    }
+  },
+  "budget": {
+    "ambiguous": {
+      "cap": 10,
+      "held": 10,
+      "used": 0,
+      "available": 0,
+      "generation": 8
+    },
+    "second_settled": {
+      "cap": 10,
+      "held": 6,
+      "used": 2,
+      "available": 2,
+      "generation": 8
+    },
+    "both_settled": {
+      "cap": 10,
+      "held": 0,
+      "used": 9,
+      "available": 1,
+      "generation": 8
+    }
+  }
+}

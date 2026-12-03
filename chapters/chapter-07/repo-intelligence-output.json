@@ -1,0 +1,110 @@
+{
+  "scenario": "Harrowgate-RET-7-L03-Synthetic-Reference",
+  "ast_modules_parsed": 4,
+  "ast_import_edges": [
+    [
+      "checkout/adapter.py",
+      "returns/service.py"
+    ],
+    [
+      "returns/service.py",
+      "returns/policy.py"
+    ]
+  ],
+  "ast_call_edges": [
+    [
+      "checkout/adapter.py",
+      "returns/service.py"
+    ],
+    [
+      "returns/service.py",
+      "returns/policy.py"
+    ]
+  ],
+  "reverse_impact_from_policy": [
+    "returns/policy.py",
+    "returns/service.py",
+    "checkout/adapter.py"
+  ],
+  "lexical_top5": [
+    "EX-RETURNS-STALE",
+    "ADR-014-OLD",
+    "CODE-CHECKOUT",
+    "CODE-POLICY",
+    "CONTRACT-CHK-V2"
+  ],
+  "lexical_top5_stale_or_unauthorised": [
+    "EX-RETURNS-STALE",
+    "ADR-014-OLD"
+  ],
+  "rrf_ranking": [
+    [
+      "CODE-POLICY",
+      0.04740306
+    ],
+    [
+      "CONTRACT-CHK-V2",
+      0.04738666
+    ],
+    [
+      "CODE-CHECKOUT",
+      0.04688263
+    ],
+    [
+      "CODE-SERVICE",
+      0.04592803
+    ],
+    [
+      "SPEC-RET-7",
+      0.03252247
+    ],
+    [
+      "ADR-014-OLD",
+      0.03200205
+    ],
+    [
+      "EX-RETURNS-STALE",
+      0.03131882
+    ],
+    [
+      "SEC-SIGNING-KEYS",
+      0.02963126
+    ]
+  ],
+  "admission": {
+    "disposition": "ADMITTED",
+    "admitted": [
+      "CODE-POLICY",
+      "CONTRACT-CHK-V2",
+      "CODE-CHECKOUT",
+      "CODE-SERVICE",
+      "SPEC-RET-7"
+    ],
+    "excluded": [],
+    "acl_denied_count": 0,
+    "mandatory_invariants": [
+      "INV-WIRE-V2: response must contain wire_version == 'v2'",
+      "INV-RET7-INCLUSIVE-30: days == 30 must evaluate eligible",
+      "INV-RET7-REJECT-31: days == 31 must evaluate ineligible",
+      "INV-RET7-REJECT-NEG: negative or non-integer days must raise ValueError"
+    ],
+    "bundle_digest": "232d23a62a7584b97ce8f477c0f1f992f6511bce310742f7ca8e99c2f75c6ba7"
+  },
+  "admitted_precision": 1.0,
+  "admitted_recall": 1.0,
+  "acl_probe_top1_raw": "SEC-SIGNING-KEYS",
+  "acl_probe_denied_count": 1,
+  "acl_probe_redacted": true,
+  "memory_write_trusted_old": "WRITE_ADMITTED",
+  "memory_write_trusted_new": "WRITE_ADMITTED",
+  "memory_write_poison_attempt": "WRITE_REJECTED_UNTRUSTED_PROVENANCE",
+  "memory_invalidated_on_rev_upgrade": [
+    "MEM-001"
+  ],
+  "memory_recalled_rev204": [
+    "MEM-002"
+  ],
+  "compaction_invariant_preserving": true,
+  "compaction_lossy_rejected": true,
+  "compaction_lossy_missing_count": 4
+}

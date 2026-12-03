@@ -1,0 +1,22 @@
+{
+  "synthetic": true,
+  "model_calls": 0,
+  "rates_usd_per_million": [
+    "3",
+    "0.30",
+    "15"
+  ],
+  "original_cost_usd": "0.0753",
+  "compacted_cost_usd": "0.0801",
+  "original_input_tokens": 41000,
+  "compacted_input_tokens": 29500,
+  "parser_outcomes": [
+    "supported",
+    "semantic_mismatch",
+    "parse_failure",
+    "supported",
+    "parse_failure",
+    "parse_failure"
+  ],
+  "no_accepted_outcomes_cost": null
+}

@@ -1,0 +1,61 @@
+{
+  "synthetic": true,
+  "history": [
+    {
+      "generation": 1,
+      "cutoff": 2100,
+      "audience": "client-demo",
+      "source_digest": "8b98cec9f58044d592c43a21cf4f71f8d763755e77f223c047f7e41e8b278f8f",
+      "claim": "intelligence_full_arc",
+      "eligible": false,
+      "counts": {
+        "ready": 18,
+        "red": 4,
+        "unknown": 2
+      }
+    },
+    {
+      "generation": 2,
+      "cutoff": 2100,
+      "audience": "client-demo",
+      "source_digest": "32eae37775234f47c79ac8c64f4361019384df10bf51f499f7aae371d8db030a",
+      "claim": "intelligence_full_arc",
+      "eligible": false,
+      "counts": {
+        "ready": 19,
+        "red": 4,
+        "unknown": 1
+      }
+    },
+    {
+      "generation": 3,
+      "cutoff": 2100,
+      "audience": "client-demo",
+      "source_digest": "4345fac7a215e244f8a7f55eb70e46d65e8b201b739102d77558ef7b089c7360",
+      "claim": "intelligence_full_arc",
+      "eligible": true,
+      "counts": {
+        "ready": 20,
+        "red": 4,
+        "unknown": 0
+      }
+    },
+    {
+      "generation": 4,
+      "cutoff": 2300,
+      "audience": "client-demo",
+      "source_digest": "4345fac7a215e244f8a7f55eb70e46d65e8b201b739102d77558ef7b089c7360",
+      "claim": "intelligence_full_arc",
+      "eligible": false,
+      "counts": {
+        "ready": 14,
+        "red": 10,
+        "unknown": 0
+      }
+    }
+  ],
+  "reservation": "reserved_not_delivered",
+  "stale_release_denied": true,
+  "old_request_retry": "historical_receipt_only",
+  "delivery_performed": false
+}

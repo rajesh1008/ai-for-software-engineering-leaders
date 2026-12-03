@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "value": 3,
+    "cancelled": 1,
+    "open_at_horizon": 4,
+    "immature": 2
+  },
+  "mature": 8,
+  "value_share": 0.375,
+  "cancel_share": 0.125
+}

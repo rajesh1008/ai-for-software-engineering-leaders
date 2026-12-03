@@ -1,0 +1,25 @@
+{
+  "synthetic": true,
+  "model_calls": 0,
+  "projected_fields": [
+    "change_id",
+    "review_event"
+  ],
+  "red_required_field": "denied",
+  "client_trace": {
+    "scope": "fictional-service",
+    "subject": "6c8b6f8d9c09db798dabe326f8820f3c3d99649a3916c8deb3b8450b60fa50b5",
+    "policy": "p3",
+    "changes": [
+      {
+        "change_ref": "C1",
+        "origin": "agent_recorded"
+      },
+      {
+        "change_ref": "C2",
+        "origin": "mixed"
+      }
+    ],
+    "review_disposition": "eligible_for_release_review"
+  }
+}

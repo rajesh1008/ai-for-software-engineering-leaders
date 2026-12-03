@@ -1,0 +1,51 @@
+{
+  "baseline": {
+    "demand": 80,
+    "verified": 30,
+    "external": 0,
+    "build_queue": 50,
+    "review_queue": 0,
+    "end_of_day_wip_mean": "55/2"
+  },
+  "faster_build": {
+    "demand": 80,
+    "verified": 50,
+    "external": 0,
+    "build_queue": 0,
+    "review_queue": 30,
+    "end_of_day_wip_mean": "33/2"
+  },
+  "faster_build_capped": {
+    "demand": 80,
+    "verified": 50,
+    "external": 25,
+    "build_queue": 0,
+    "review_queue": 5,
+    "end_of_day_wip_mean": "24/5"
+  },
+  "review_elevated": {
+    "demand": 80,
+    "verified": 70,
+    "external": 7,
+    "build_queue": 0,
+    "review_queue": 3,
+    "end_of_day_wip_mean": "27/10"
+  },
+  "finite_window": {
+    "area": 7,
+    "mean_inventory": "7/5",
+    "completions": 2
+  },
+  "mm1_4_of_5": {
+    "utilisation": "4/5",
+    "mean_system_time": "1",
+    "mean_queue_time": "4/5",
+    "mean_inventory": "4"
+  },
+  "mm1_49_of_5": {
+    "utilisation": "49/50",
+    "mean_system_time": "10",
+    "mean_queue_time": "49/5",
+    "mean_inventory": "49"
+  }
+}

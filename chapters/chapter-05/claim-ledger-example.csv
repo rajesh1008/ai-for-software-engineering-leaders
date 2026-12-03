@@ -1,0 +1,5 @@
+claim_id,assertion,status,design_grade,owner,permitted_use,next_evidence
+H-01,55% developer throughput improvement,claimed,unverified assertion,CTO,request original methodology,metric denominator population and version
+H-02,Local adoption is high,reported usage,descriptive pending verification,Developer experience,investigate usage,eligibility definition and retention
+H-03,Faster delivery with stable reliability,untested outcome hypothesis,unverified,VP Engineering,design local study,baseline and mature comparison
+LAB-02,Descriptive failure contrast +5 percentage points,executed synthetic,illustrative fixture,Kit maintainer,teaching only,never promote to field claim

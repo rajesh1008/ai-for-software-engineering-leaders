@@ -1,0 +1,25 @@
+{
+  "source": "synthetic first-removal fixture",
+  "60_seconds": {
+    "horizon_seconds": 60,
+    "accepted": 6,
+    "removed": 2,
+    "survived": 2,
+    "unknown": 2,
+    "survival_bounds": [
+      "1/3",
+      "2/3"
+    ]
+  },
+  "30_seconds": {
+    "horizon_seconds": 30,
+    "accepted": 6,
+    "removed": 1,
+    "survived": 4,
+    "unknown": 1,
+    "survival_bounds": [
+      "2/3",
+      "5/6"
+    ]
+  }
+}

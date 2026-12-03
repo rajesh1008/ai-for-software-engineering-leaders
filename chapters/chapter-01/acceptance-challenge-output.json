@@ -1,0 +1,32 @@
+{
+  "source": "synthetic counterfactual teaching variant",
+  "periods": {
+    "after": {
+      "matured_deployments": 4,
+      "excluded_immature": 0,
+      "median_cycle_hours": 48.0,
+      "change_failure_rate": 0.5,
+      "suggestion_telemetry": {
+        "offered": 7,
+        "accepted": 6,
+        "retained": 3,
+        "removed": 2,
+        "unknown": 1
+      },
+      "review_minutes": 510
+    },
+    "before": {
+      "matured_deployments": 4,
+      "excluded_immature": 0,
+      "median_cycle_hours": 48.0,
+      "change_failure_rate": 0.25,
+      "suggestion_telemetry": null,
+      "review_minutes": 240
+    }
+  },
+  "synthetic_request_lead_hours": {
+    "before": 96.0,
+    "after": 96.0
+  },
+  "limitations": "Request timestamps and duration adjustment stipulated, no observed user preference or causal inference."
+}

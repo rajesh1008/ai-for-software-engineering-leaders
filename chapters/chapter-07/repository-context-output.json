@@ -1,0 +1,47 @@
+{
+  "synthetic": true,
+  "manifest": {
+    "normative": "ccdbb7ccc41c91c36b9f30f68ff0ec942d4435f2a088a4d6e65da3af78217742",
+    "rule": "inclusive_30",
+    "excluded": [
+      "architecture/adr-014.md",
+      "examples/returns.md"
+    ]
+  },
+  "cases": [
+    [
+      0,
+      true
+    ],
+    [
+      29,
+      true
+    ],
+    [
+      30,
+      true
+    ],
+    [
+      31,
+      false
+    ],
+    [
+      60,
+      false
+    ],
+    [
+      61,
+      false
+    ]
+  ],
+  "decisions": {
+    "correct": "eligible for review",
+    "stale_adr": "requirement mismatch",
+    "off_by_one": "requirement mismatch",
+    "wrong_branch": "wrong workspace",
+    "extra_write": "write scope mismatch",
+    "stale_manifest": "stale context"
+  },
+  "execution_authorised": false,
+  "model_calls": 0
+}

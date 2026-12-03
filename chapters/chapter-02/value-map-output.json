@@ -1,0 +1,27 @@
+{
+  "synthetic": true,
+  "incident": {
+    "cash_loss": "8000",
+    "capacity_valuation": "1800",
+    "expected_future_loss_separate": "6000"
+  },
+  "migration": {
+    "baseline_cost": "45000",
+    "new_total_cost": "25000",
+    "baseline_surplus": "-15000",
+    "conditional_new_surplus": "5000",
+    "economically_plausible": true,
+    "required_checks_all_pass": false,
+    "release_authorised": false,
+    "realised_benefit": null
+  },
+  "run": {
+    "total_cost": "200",
+    "attempts": 4,
+    "unique_work": 3,
+    "accepted_work": 2,
+    "unknown_work": 1,
+    "cost_per_accepted_work": "100",
+    "cost_per_attempt": "50"
+  }
+}

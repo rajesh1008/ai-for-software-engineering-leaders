@@ -1,0 +1,48 @@
+{
+  "synthetic": true,
+  "activity": {
+    "missing": [
+      "act-E"
+    ],
+    "unexpected": [],
+    "unknown": [],
+    "unassigned_hours": {},
+    "identified_hours_by_work": {
+      "incident-i1": "6",
+      "w1": "3",
+      "w2": "3"
+    },
+    "complete": false
+  },
+  "renewal": {
+    "basis": "USD|2026-08-01/2026-11-01|cash|undiscounted",
+    "options": {
+      "retain": {
+        "gate": "pass",
+        "cost_low": "3700",
+        "cost_high": "3700",
+        "saving_low": "0",
+        "saving_high": "0",
+        "strictly_cheaper_under_bounds": false
+      },
+      "switch": {
+        "gate": "unknown",
+        "cost_low": "3150",
+        "cost_high": "3950",
+        "saving_low": "-250",
+        "saving_high": "550",
+        "strictly_cheaper_under_bounds": false
+      },
+      "unbounded": {
+        "gate": "unknown",
+        "cost_low": "3150",
+        "cost_high": null,
+        "saving_low": null,
+        "saving_high": "550",
+        "strictly_cheaper_under_bounds": false
+      }
+    },
+    "renewal_authorised": false
+  },
+  "transition_switching_value_at_other_costs_3250": "450"
+}

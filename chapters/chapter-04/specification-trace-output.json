@@ -1,0 +1,54 @@
+{
+  "initial": {
+    "artifact": "build-b",
+    "environment": "staging-profile-v1",
+    "criteria": 4,
+    "verified": 1,
+    "eligible_for_review": false,
+    "dispositions": {
+      "R-ACCESS:1:deny-other-team": "NO_MATCHING_INDEPENDENT_RESULT",
+      "R-HANDOVER:2:missing-evidence": "VERIFIED",
+      "R-HANDOVER:2:next-action": "NO_MATCHING_INDEPENDENT_RESULT",
+      "R-LATENCY:1:p95-load": "NO_MATCHING_INDEPENDENT_RESULT"
+    }
+  },
+  "retested": {
+    "artifact": "build-b",
+    "environment": "staging-profile-v1",
+    "criteria": 4,
+    "verified": 4,
+    "eligible_for_review": true,
+    "dispositions": {
+      "R-ACCESS:1:deny-other-team": "VERIFIED",
+      "R-HANDOVER:2:missing-evidence": "VERIFIED",
+      "R-HANDOVER:2:next-action": "VERIFIED",
+      "R-LATENCY:1:p95-load": "VERIFIED"
+    }
+  },
+  "conflicting": {
+    "artifact": "build-b",
+    "environment": "staging-profile-v1",
+    "criteria": 4,
+    "verified": 3,
+    "eligible_for_review": false,
+    "dispositions": {
+      "R-ACCESS:1:deny-other-team": "VERIFIED",
+      "R-HANDOVER:2:missing-evidence": "VERIFIED",
+      "R-HANDOVER:2:next-action": "VERIFIED",
+      "R-LATENCY:1:p95-load": "UNRESOLVED_OR_CONFLICTING_RESULT"
+    }
+  },
+  "new_artifact": {
+    "artifact": "build-c",
+    "environment": "staging-profile-v1",
+    "criteria": 4,
+    "verified": 0,
+    "eligible_for_review": false,
+    "dispositions": {
+      "R-ACCESS:1:deny-other-team": "NO_REVIEWED_LINK",
+      "R-HANDOVER:2:missing-evidence": "NO_REVIEWED_LINK",
+      "R-HANDOVER:2:next-action": "NO_REVIEWED_LINK",
+      "R-LATENCY:1:p95-load": "NO_REVIEWED_LINK"
+    }
+  }
+}

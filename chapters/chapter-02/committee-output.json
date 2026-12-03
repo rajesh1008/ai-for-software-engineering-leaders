@@ -1,0 +1,64 @@
+{
+  "synthetic": true,
+  "claims": [
+    {
+      "arc": "cycle_time",
+      "scope": "July rehearsal",
+      "start": "2026-07-01",
+      "end": "2026-08-01",
+      "status": "descriptive",
+      "source_kind": "synthetic",
+      "owner": "Measurement owner",
+      "next_check": "Complete cohort and assignment record",
+      "evidence_id": "cohort"
+    },
+    {
+      "arc": "rework",
+      "scope": "July rehearsal",
+      "start": "2026-07-01",
+      "end": "2026-08-01",
+      "status": "incomplete",
+      "source_kind": "synthetic",
+      "owner": "Review owner",
+      "next_check": "Resolve expected activity inventory",
+      "evidence_id": "activity"
+    },
+    {
+      "arc": "reliability",
+      "scope": "July rehearsal",
+      "start": "2026-07-01",
+      "end": "2026-08-01",
+      "status": "incomplete",
+      "source_kind": "synthetic",
+      "owner": "Operations owner",
+      "next_check": "Resolve credit and exposure",
+      "evidence_id": "credit"
+    },
+    {
+      "arc": "estate",
+      "scope": "July rehearsal",
+      "start": "2026-07-01",
+      "end": "2026-08-01",
+      "status": "scenario",
+      "source_kind": "synthetic",
+      "owner": "Service owner",
+      "next_check": "Verify equivalence and exit plan",
+      "evidence_id": "migration"
+    }
+  ],
+  "result": {
+    "structure_valid": true,
+    "non_production_arcs": [
+      "cycle_time",
+      "estate",
+      "reliability",
+      "rework"
+    ],
+    "authorises_commitment": false
+  },
+  "rejections": {
+    "missing_arc": "one record per arc required",
+    "status_inflation": "synthetic evidence cannot be production evidence",
+    "missing_check": "explicit next check required for unresolved claim"
+  }
+}

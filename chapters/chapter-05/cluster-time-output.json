@@ -1,0 +1,46 @@
+{
+  "paired_difference": "-5/2",
+  "sharp_null_p": "1/8",
+  "wedge_pooled": "7",
+  "wedge_concurrent": {
+    "1": "2",
+    "2": "2"
+  },
+  "wedge_concurrent_average": "2",
+  "switchback_sequence": [
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    0,
+    0,
+    1,
+    1
+  ],
+  "switchback_outcomes": [
+    10,
+    10,
+    12,
+    15,
+    13,
+    12,
+    13,
+    10,
+    12,
+    15
+  ],
+  "realised_lag1_ht": [
+    "40/9",
+    [
+      2,
+      2
+    ]
+  ],
+  "design_expectations": {
+    "0": "2",
+    "1": "5",
+    "2": "5"
+  }
+}

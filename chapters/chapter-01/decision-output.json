@@ -1,0 +1,99 @@
+{
+  "routine_candidate": {
+    "action": "ELIGIBLE_FOR_HUMAN_REVIEW",
+    "reasons": [],
+    "good_bounds": [
+      "93/100",
+      "19/20"
+    ],
+    "net_value_bounds": [
+      "100",
+      "460"
+    ]
+  },
+  "routine_approved": {
+    "action": "APPROVED_FOR_BOUNDED_EXPANSION",
+    "reasons": [],
+    "good_bounds": [
+      "93/100",
+      "19/20"
+    ],
+    "net_value_bounds": [
+      "100",
+      "460"
+    ]
+  },
+  "unknown_telemetry": {
+    "action": "HOLD_FOR_EVIDENCE",
+    "reasons": [
+      "incomplete_evidence"
+    ],
+    "good_bounds": [
+      "93/100",
+      "19/20"
+    ],
+    "net_value_bounds": [
+      "100",
+      "460"
+    ]
+  },
+  "severe_event": {
+    "action": "PAUSE_AND_ESCALATE",
+    "reasons": [
+      "confirmed_severe_event",
+      "incomplete_evidence"
+    ],
+    "good_bounds": [
+      "93/100",
+      "19/20"
+    ],
+    "net_value_bounds": [
+      "100",
+      "460"
+    ]
+  },
+  "queue_and_cost": {
+    "action": "REDESIGN_OR_REMEASURE",
+    "reasons": [
+      "review_tail_exceeds_limit",
+      "nonpositive_downside_value"
+    ],
+    "good_bounds": [
+      "93/100",
+      "19/20"
+    ],
+    "net_value_bounds": [
+      "-150",
+      "210"
+    ]
+  },
+  "consequential_same_records": {
+    "action": "HOLD_FOR_EVIDENCE",
+    "reasons": [
+      "unknown_rate_exceeds_limit",
+      "review_tail_exceeds_limit"
+    ],
+    "good_bounds": [
+      "93/100",
+      "19/20"
+    ],
+    "net_value_bounds": [
+      "100",
+      "460"
+    ]
+  },
+  "quality_floor_missed": {
+    "action": "REDESIGN_OR_REMEASURE",
+    "reasons": [
+      "quality_lower_bound_below_floor"
+    ],
+    "good_bounds": [
+      "17/20",
+      "87/100"
+    ],
+    "net_value_bounds": [
+      "100",
+      "460"
+    ]
+  }
+}

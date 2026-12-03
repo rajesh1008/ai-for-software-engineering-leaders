@@ -1,0 +1,49 @@
+{
+  "intelligence": {
+    "disposition": "restricted-investigation-ready",
+    "blockers": [],
+    "production_authority": false
+  },
+  "review": {
+    "disposition": "defer-or-restrict",
+    "blockers": [
+      {
+        "name": "ownership",
+        "status": "conflict"
+      },
+      {
+        "name": "run_link",
+        "status": "unverified"
+      }
+    ],
+    "production_authority": false
+  },
+  "modernisation": {
+    "disposition": "defer-or-restrict",
+    "blockers": [
+      {
+        "name": "configuration",
+        "status": "unverified"
+      },
+      {
+        "name": "reference_input",
+        "status": "missing"
+      }
+    ],
+    "production_authority": false
+  },
+  "assistant": {
+    "disposition": "defer-or-restrict",
+    "blockers": [
+      {
+        "name": "freshness",
+        "status": "unverified"
+      },
+      {
+        "name": "permissions",
+        "status": "unverified"
+      }
+    ],
+    "production_authority": false
+  }
+}

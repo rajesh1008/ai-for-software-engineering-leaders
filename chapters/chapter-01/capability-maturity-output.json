@@ -1,0 +1,1201 @@
+{
+  "synthetic": true,
+  "initial_advisory": {
+    "scope": "demo-repo",
+    "revision": "r1",
+    "cutoff": 10,
+    "max_age": 10,
+    "profile": "advisory",
+    "snapshot_sha256": "7503f1a9478ae392f138c67804c8f0281f7c2be613aa3bc995adcb8dd6bd720a",
+    "dimensions": {
+      "outcomes": {
+        "demonstrated_prefix": 4,
+        "required": 1,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_outcome",
+            "status": "pass",
+            "record_id": "outcomes-1"
+          },
+          {
+            "level": 2,
+            "challenge": "eligible_population",
+            "status": "pass",
+            "record_id": "outcomes-2"
+          },
+          {
+            "level": 3,
+            "challenge": "reproduced_comparison",
+            "status": "pass",
+            "record_id": "outcomes-3"
+          },
+          {
+            "level": 4,
+            "challenge": "renewal_evidence",
+            "status": "pass",
+            "record_id": "outcomes-4"
+          }
+        ]
+      },
+      "context": {
+        "demonstrated_prefix": 4,
+        "required": 1,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "owned_source",
+            "status": "pass",
+            "record_id": "context-1"
+          },
+          {
+            "level": 2,
+            "challenge": "versioned_scope",
+            "status": "pass",
+            "record_id": "context-2"
+          },
+          {
+            "level": 3,
+            "challenge": "freshness_challenge",
+            "status": "pass",
+            "record_id": "context-3"
+          },
+          {
+            "level": 4,
+            "challenge": "cross_boundary_invalidation",
+            "status": "pass",
+            "record_id": "context-4"
+          }
+        ]
+      },
+      "verification": {
+        "demonstrated_prefix": 1,
+        "required": 1,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_oracle",
+            "status": "pass",
+            "record_id": "verification-1"
+          },
+          {
+            "level": 2,
+            "challenge": "independent_acceptance",
+            "status": "fail",
+            "record_id": "verification-2"
+          },
+          {
+            "level": 3,
+            "challenge": "negative_controls",
+            "status": "pass",
+            "record_id": "verification-3"
+          },
+          {
+            "level": 4,
+            "challenge": "longitudinal_regression",
+            "status": "pass",
+            "record_id": "verification-4"
+          }
+        ]
+      },
+      "authority": {
+        "demonstrated_prefix": 4,
+        "required": 1,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_owner",
+            "status": "pass",
+            "record_id": "authority-1"
+          },
+          {
+            "level": 2,
+            "challenge": "enforced_scope",
+            "status": "pass",
+            "record_id": "authority-2"
+          },
+          {
+            "level": 3,
+            "challenge": "denial_rehearsal",
+            "status": "pass",
+            "record_id": "authority-3"
+          },
+          {
+            "level": 4,
+            "challenge": "revocation_rehearsal",
+            "status": "pass",
+            "record_id": "authority-4"
+          }
+        ]
+      },
+      "operations": {
+        "demonstrated_prefix": 4,
+        "required": 1,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_responder",
+            "status": "pass",
+            "record_id": "operations-1"
+          },
+          {
+            "level": 2,
+            "challenge": "event_reconciliation",
+            "status": "pass",
+            "record_id": "operations-2"
+          },
+          {
+            "level": 3,
+            "challenge": "recovery_rehearsal",
+            "status": "pass",
+            "record_id": "operations-3"
+          },
+          {
+            "level": 4,
+            "challenge": "continuity_drill",
+            "status": "pass",
+            "record_id": "operations-4"
+          }
+        ]
+      },
+      "people": {
+        "demonstrated_prefix": 4,
+        "required": 1,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_accountable_human",
+            "status": "pass",
+            "record_id": "people-1"
+          },
+          {
+            "level": 2,
+            "challenge": "demonstrated_handoff",
+            "status": "pass",
+            "record_id": "people-2"
+          },
+          {
+            "level": 3,
+            "challenge": "independent_challenge",
+            "status": "pass",
+            "record_id": "people-3"
+          },
+          {
+            "level": 4,
+            "challenge": "succession_drill",
+            "status": "pass",
+            "record_id": "people-4"
+          }
+        ]
+      },
+      "economics": {
+        "demonstrated_prefix": 4,
+        "required": 1,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "cost_owner",
+            "status": "pass",
+            "record_id": "economics-1"
+          },
+          {
+            "level": 2,
+            "challenge": "complete_cost_boundary",
+            "status": "pass",
+            "record_id": "economics-2"
+          },
+          {
+            "level": 3,
+            "challenge": "counterfactual_cost",
+            "status": "pass",
+            "record_id": "economics-3"
+          },
+          {
+            "level": 4,
+            "challenge": "renewal_sensitivity",
+            "status": "pass",
+            "record_id": "economics-4"
+          }
+        ]
+      }
+    },
+    "blocking_gaps": [],
+    "disposition": "eligible_for_review_only",
+    "authorised": false
+  },
+  "initial_bounded_patch": {
+    "scope": "demo-repo",
+    "revision": "r1",
+    "cutoff": 10,
+    "max_age": 10,
+    "profile": "bounded_patch",
+    "snapshot_sha256": "4c4dd534b3e92ff77b50e22ea817eb2de63be56ab1ba46e80632bcf4ad525258",
+    "dimensions": {
+      "outcomes": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_outcome",
+            "status": "pass",
+            "record_id": "outcomes-1"
+          },
+          {
+            "level": 2,
+            "challenge": "eligible_population",
+            "status": "pass",
+            "record_id": "outcomes-2"
+          },
+          {
+            "level": 3,
+            "challenge": "reproduced_comparison",
+            "status": "pass",
+            "record_id": "outcomes-3"
+          },
+          {
+            "level": 4,
+            "challenge": "renewal_evidence",
+            "status": "pass",
+            "record_id": "outcomes-4"
+          }
+        ]
+      },
+      "context": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "owned_source",
+            "status": "pass",
+            "record_id": "context-1"
+          },
+          {
+            "level": 2,
+            "challenge": "versioned_scope",
+            "status": "pass",
+            "record_id": "context-2"
+          },
+          {
+            "level": 3,
+            "challenge": "freshness_challenge",
+            "status": "pass",
+            "record_id": "context-3"
+          },
+          {
+            "level": 4,
+            "challenge": "cross_boundary_invalidation",
+            "status": "pass",
+            "record_id": "context-4"
+          }
+        ]
+      },
+      "verification": {
+        "demonstrated_prefix": 1,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_oracle",
+            "status": "pass",
+            "record_id": "verification-1"
+          },
+          {
+            "level": 2,
+            "challenge": "independent_acceptance",
+            "status": "fail",
+            "record_id": "verification-2"
+          },
+          {
+            "level": 3,
+            "challenge": "negative_controls",
+            "status": "pass",
+            "record_id": "verification-3"
+          },
+          {
+            "level": 4,
+            "challenge": "longitudinal_regression",
+            "status": "pass",
+            "record_id": "verification-4"
+          }
+        ]
+      },
+      "authority": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_owner",
+            "status": "pass",
+            "record_id": "authority-1"
+          },
+          {
+            "level": 2,
+            "challenge": "enforced_scope",
+            "status": "pass",
+            "record_id": "authority-2"
+          },
+          {
+            "level": 3,
+            "challenge": "denial_rehearsal",
+            "status": "pass",
+            "record_id": "authority-3"
+          },
+          {
+            "level": 4,
+            "challenge": "revocation_rehearsal",
+            "status": "pass",
+            "record_id": "authority-4"
+          }
+        ]
+      },
+      "operations": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_responder",
+            "status": "pass",
+            "record_id": "operations-1"
+          },
+          {
+            "level": 2,
+            "challenge": "event_reconciliation",
+            "status": "pass",
+            "record_id": "operations-2"
+          },
+          {
+            "level": 3,
+            "challenge": "recovery_rehearsal",
+            "status": "pass",
+            "record_id": "operations-3"
+          },
+          {
+            "level": 4,
+            "challenge": "continuity_drill",
+            "status": "pass",
+            "record_id": "operations-4"
+          }
+        ]
+      },
+      "people": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_accountable_human",
+            "status": "pass",
+            "record_id": "people-1"
+          },
+          {
+            "level": 2,
+            "challenge": "demonstrated_handoff",
+            "status": "pass",
+            "record_id": "people-2"
+          },
+          {
+            "level": 3,
+            "challenge": "independent_challenge",
+            "status": "pass",
+            "record_id": "people-3"
+          },
+          {
+            "level": 4,
+            "challenge": "succession_drill",
+            "status": "pass",
+            "record_id": "people-4"
+          }
+        ]
+      },
+      "economics": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "cost_owner",
+            "status": "pass",
+            "record_id": "economics-1"
+          },
+          {
+            "level": 2,
+            "challenge": "complete_cost_boundary",
+            "status": "pass",
+            "record_id": "economics-2"
+          },
+          {
+            "level": 3,
+            "challenge": "counterfactual_cost",
+            "status": "pass",
+            "record_id": "economics-3"
+          },
+          {
+            "level": 4,
+            "challenge": "renewal_sensitivity",
+            "status": "pass",
+            "record_id": "economics-4"
+          }
+        ]
+      }
+    },
+    "blocking_gaps": [
+      {
+        "dimension": "verification",
+        "challenge": "independent_acceptance",
+        "status": "fail"
+      }
+    ],
+    "disposition": "not_ready",
+    "authorised": false
+  },
+  "corrected_bounded_patch": {
+    "scope": "demo-repo",
+    "revision": "r1",
+    "cutoff": 12,
+    "max_age": 10,
+    "profile": "bounded_patch",
+    "snapshot_sha256": "65da7e88b9dbd3ed873ae0cc3e77fc50bbe103d2b6400c9581dcfa5fc1dfedb4",
+    "dimensions": {
+      "outcomes": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_outcome",
+            "status": "pass",
+            "record_id": "outcomes-1"
+          },
+          {
+            "level": 2,
+            "challenge": "eligible_population",
+            "status": "pass",
+            "record_id": "outcomes-2"
+          },
+          {
+            "level": 3,
+            "challenge": "reproduced_comparison",
+            "status": "pass",
+            "record_id": "outcomes-3"
+          },
+          {
+            "level": 4,
+            "challenge": "renewal_evidence",
+            "status": "pass",
+            "record_id": "outcomes-4"
+          }
+        ]
+      },
+      "context": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "owned_source",
+            "status": "pass",
+            "record_id": "context-1"
+          },
+          {
+            "level": 2,
+            "challenge": "versioned_scope",
+            "status": "pass",
+            "record_id": "context-2"
+          },
+          {
+            "level": 3,
+            "challenge": "freshness_challenge",
+            "status": "pass",
+            "record_id": "context-3"
+          },
+          {
+            "level": 4,
+            "challenge": "cross_boundary_invalidation",
+            "status": "pass",
+            "record_id": "context-4"
+          }
+        ]
+      },
+      "verification": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_oracle",
+            "status": "pass",
+            "record_id": "verification-1"
+          },
+          {
+            "level": 2,
+            "challenge": "independent_acceptance",
+            "status": "pass",
+            "record_id": "verification-2-retest"
+          },
+          {
+            "level": 3,
+            "challenge": "negative_controls",
+            "status": "pass",
+            "record_id": "verification-3"
+          },
+          {
+            "level": 4,
+            "challenge": "longitudinal_regression",
+            "status": "pass",
+            "record_id": "verification-4"
+          }
+        ]
+      },
+      "authority": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_owner",
+            "status": "pass",
+            "record_id": "authority-1"
+          },
+          {
+            "level": 2,
+            "challenge": "enforced_scope",
+            "status": "pass",
+            "record_id": "authority-2"
+          },
+          {
+            "level": 3,
+            "challenge": "denial_rehearsal",
+            "status": "pass",
+            "record_id": "authority-3"
+          },
+          {
+            "level": 4,
+            "challenge": "revocation_rehearsal",
+            "status": "pass",
+            "record_id": "authority-4"
+          }
+        ]
+      },
+      "operations": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_responder",
+            "status": "pass",
+            "record_id": "operations-1"
+          },
+          {
+            "level": 2,
+            "challenge": "event_reconciliation",
+            "status": "pass",
+            "record_id": "operations-2"
+          },
+          {
+            "level": 3,
+            "challenge": "recovery_rehearsal",
+            "status": "pass",
+            "record_id": "operations-3"
+          },
+          {
+            "level": 4,
+            "challenge": "continuity_drill",
+            "status": "pass",
+            "record_id": "operations-4"
+          }
+        ]
+      },
+      "people": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_accountable_human",
+            "status": "pass",
+            "record_id": "people-1"
+          },
+          {
+            "level": 2,
+            "challenge": "demonstrated_handoff",
+            "status": "pass",
+            "record_id": "people-2"
+          },
+          {
+            "level": 3,
+            "challenge": "independent_challenge",
+            "status": "pass",
+            "record_id": "people-3"
+          },
+          {
+            "level": 4,
+            "challenge": "succession_drill",
+            "status": "pass",
+            "record_id": "people-4"
+          }
+        ]
+      },
+      "economics": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "cost_owner",
+            "status": "pass",
+            "record_id": "economics-1"
+          },
+          {
+            "level": 2,
+            "challenge": "complete_cost_boundary",
+            "status": "pass",
+            "record_id": "economics-2"
+          },
+          {
+            "level": 3,
+            "challenge": "counterfactual_cost",
+            "status": "pass",
+            "record_id": "economics-3"
+          },
+          {
+            "level": 4,
+            "challenge": "renewal_sensitivity",
+            "status": "pass",
+            "record_id": "economics-4"
+          }
+        ]
+      }
+    },
+    "blocking_gaps": [],
+    "disposition": "eligible_for_review_only",
+    "authorised": false
+  },
+  "old_snapshot_replay": {
+    "scope": "demo-repo",
+    "revision": "r1",
+    "cutoff": 10,
+    "max_age": 10,
+    "profile": "bounded_patch",
+    "snapshot_sha256": "4c4dd534b3e92ff77b50e22ea817eb2de63be56ab1ba46e80632bcf4ad525258",
+    "dimensions": {
+      "outcomes": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_outcome",
+            "status": "pass",
+            "record_id": "outcomes-1"
+          },
+          {
+            "level": 2,
+            "challenge": "eligible_population",
+            "status": "pass",
+            "record_id": "outcomes-2"
+          },
+          {
+            "level": 3,
+            "challenge": "reproduced_comparison",
+            "status": "pass",
+            "record_id": "outcomes-3"
+          },
+          {
+            "level": 4,
+            "challenge": "renewal_evidence",
+            "status": "pass",
+            "record_id": "outcomes-4"
+          }
+        ]
+      },
+      "context": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "owned_source",
+            "status": "pass",
+            "record_id": "context-1"
+          },
+          {
+            "level": 2,
+            "challenge": "versioned_scope",
+            "status": "pass",
+            "record_id": "context-2"
+          },
+          {
+            "level": 3,
+            "challenge": "freshness_challenge",
+            "status": "pass",
+            "record_id": "context-3"
+          },
+          {
+            "level": 4,
+            "challenge": "cross_boundary_invalidation",
+            "status": "pass",
+            "record_id": "context-4"
+          }
+        ]
+      },
+      "verification": {
+        "demonstrated_prefix": 1,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_oracle",
+            "status": "pass",
+            "record_id": "verification-1"
+          },
+          {
+            "level": 2,
+            "challenge": "independent_acceptance",
+            "status": "fail",
+            "record_id": "verification-2"
+          },
+          {
+            "level": 3,
+            "challenge": "negative_controls",
+            "status": "pass",
+            "record_id": "verification-3"
+          },
+          {
+            "level": 4,
+            "challenge": "longitudinal_regression",
+            "status": "pass",
+            "record_id": "verification-4"
+          }
+        ]
+      },
+      "authority": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_owner",
+            "status": "pass",
+            "record_id": "authority-1"
+          },
+          {
+            "level": 2,
+            "challenge": "enforced_scope",
+            "status": "pass",
+            "record_id": "authority-2"
+          },
+          {
+            "level": 3,
+            "challenge": "denial_rehearsal",
+            "status": "pass",
+            "record_id": "authority-3"
+          },
+          {
+            "level": 4,
+            "challenge": "revocation_rehearsal",
+            "status": "pass",
+            "record_id": "authority-4"
+          }
+        ]
+      },
+      "operations": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_responder",
+            "status": "pass",
+            "record_id": "operations-1"
+          },
+          {
+            "level": 2,
+            "challenge": "event_reconciliation",
+            "status": "pass",
+            "record_id": "operations-2"
+          },
+          {
+            "level": 3,
+            "challenge": "recovery_rehearsal",
+            "status": "pass",
+            "record_id": "operations-3"
+          },
+          {
+            "level": 4,
+            "challenge": "continuity_drill",
+            "status": "pass",
+            "record_id": "operations-4"
+          }
+        ]
+      },
+      "people": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_accountable_human",
+            "status": "pass",
+            "record_id": "people-1"
+          },
+          {
+            "level": 2,
+            "challenge": "demonstrated_handoff",
+            "status": "pass",
+            "record_id": "people-2"
+          },
+          {
+            "level": 3,
+            "challenge": "independent_challenge",
+            "status": "pass",
+            "record_id": "people-3"
+          },
+          {
+            "level": 4,
+            "challenge": "succession_drill",
+            "status": "pass",
+            "record_id": "people-4"
+          }
+        ]
+      },
+      "economics": {
+        "demonstrated_prefix": 4,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "cost_owner",
+            "status": "pass",
+            "record_id": "economics-1"
+          },
+          {
+            "level": 2,
+            "challenge": "complete_cost_boundary",
+            "status": "pass",
+            "record_id": "economics-2"
+          },
+          {
+            "level": 3,
+            "challenge": "counterfactual_cost",
+            "status": "pass",
+            "record_id": "economics-3"
+          },
+          {
+            "level": 4,
+            "challenge": "renewal_sensitivity",
+            "status": "pass",
+            "record_id": "economics-4"
+          }
+        ]
+      }
+    },
+    "blocking_gaps": [
+      {
+        "dimension": "verification",
+        "challenge": "independent_acceptance",
+        "status": "fail"
+      }
+    ],
+    "disposition": "not_ready",
+    "authorised": false
+  },
+  "expired_bounded_patch": {
+    "scope": "demo-repo",
+    "revision": "r1",
+    "cutoff": 23,
+    "max_age": 10,
+    "profile": "bounded_patch",
+    "snapshot_sha256": "bd2bb304f80cd853e513b988f268e58e3541b3ddbe6479911b0717cb8f0f66db",
+    "dimensions": {
+      "outcomes": {
+        "demonstrated_prefix": 0,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_outcome",
+            "status": "stale",
+            "record_id": "outcomes-1"
+          },
+          {
+            "level": 2,
+            "challenge": "eligible_population",
+            "status": "stale",
+            "record_id": "outcomes-2"
+          },
+          {
+            "level": 3,
+            "challenge": "reproduced_comparison",
+            "status": "stale",
+            "record_id": "outcomes-3"
+          },
+          {
+            "level": 4,
+            "challenge": "renewal_evidence",
+            "status": "stale",
+            "record_id": "outcomes-4"
+          }
+        ]
+      },
+      "context": {
+        "demonstrated_prefix": 0,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "owned_source",
+            "status": "stale",
+            "record_id": "context-1"
+          },
+          {
+            "level": 2,
+            "challenge": "versioned_scope",
+            "status": "stale",
+            "record_id": "context-2"
+          },
+          {
+            "level": 3,
+            "challenge": "freshness_challenge",
+            "status": "stale",
+            "record_id": "context-3"
+          },
+          {
+            "level": 4,
+            "challenge": "cross_boundary_invalidation",
+            "status": "stale",
+            "record_id": "context-4"
+          }
+        ]
+      },
+      "verification": {
+        "demonstrated_prefix": 0,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_oracle",
+            "status": "stale",
+            "record_id": "verification-1"
+          },
+          {
+            "level": 2,
+            "challenge": "independent_acceptance",
+            "status": "stale",
+            "record_id": "verification-2-retest"
+          },
+          {
+            "level": 3,
+            "challenge": "negative_controls",
+            "status": "stale",
+            "record_id": "verification-3"
+          },
+          {
+            "level": 4,
+            "challenge": "longitudinal_regression",
+            "status": "stale",
+            "record_id": "verification-4"
+          }
+        ]
+      },
+      "authority": {
+        "demonstrated_prefix": 0,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_owner",
+            "status": "stale",
+            "record_id": "authority-1"
+          },
+          {
+            "level": 2,
+            "challenge": "enforced_scope",
+            "status": "stale",
+            "record_id": "authority-2"
+          },
+          {
+            "level": 3,
+            "challenge": "denial_rehearsal",
+            "status": "stale",
+            "record_id": "authority-3"
+          },
+          {
+            "level": 4,
+            "challenge": "revocation_rehearsal",
+            "status": "stale",
+            "record_id": "authority-4"
+          }
+        ]
+      },
+      "operations": {
+        "demonstrated_prefix": 0,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_responder",
+            "status": "stale",
+            "record_id": "operations-1"
+          },
+          {
+            "level": 2,
+            "challenge": "event_reconciliation",
+            "status": "stale",
+            "record_id": "operations-2"
+          },
+          {
+            "level": 3,
+            "challenge": "recovery_rehearsal",
+            "status": "stale",
+            "record_id": "operations-3"
+          },
+          {
+            "level": 4,
+            "challenge": "continuity_drill",
+            "status": "stale",
+            "record_id": "operations-4"
+          }
+        ]
+      },
+      "people": {
+        "demonstrated_prefix": 0,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "named_accountable_human",
+            "status": "stale",
+            "record_id": "people-1"
+          },
+          {
+            "level": 2,
+            "challenge": "demonstrated_handoff",
+            "status": "stale",
+            "record_id": "people-2"
+          },
+          {
+            "level": 3,
+            "challenge": "independent_challenge",
+            "status": "stale",
+            "record_id": "people-3"
+          },
+          {
+            "level": 4,
+            "challenge": "succession_drill",
+            "status": "stale",
+            "record_id": "people-4"
+          }
+        ]
+      },
+      "economics": {
+        "demonstrated_prefix": 0,
+        "required": 2,
+        "checks": [
+          {
+            "level": 1,
+            "challenge": "cost_owner",
+            "status": "stale",
+            "record_id": "economics-1"
+          },
+          {
+            "level": 2,
+            "challenge": "complete_cost_boundary",
+            "status": "stale",
+            "record_id": "economics-2"
+          },
+          {
+            "level": 3,
+            "challenge": "counterfactual_cost",
+            "status": "stale",
+            "record_id": "economics-3"
+          },
+          {
+            "level": 4,
+            "challenge": "renewal_sensitivity",
+            "status": "stale",
+            "record_id": "economics-4"
+          }
+        ]
+      }
+    },
+    "blocking_gaps": [
+      {
+        "dimension": "outcomes",
+        "challenge": "named_outcome",
+        "status": "stale"
+      },
+      {
+        "dimension": "outcomes",
+        "challenge": "eligible_population",
+        "status": "stale"
+      },
+      {
+        "dimension": "context",
+        "challenge": "owned_source",
+        "status": "stale"
+      },
+      {
+        "dimension": "context",
+        "challenge": "versioned_scope",
+        "status": "stale"
+      },
+      {
+        "dimension": "verification",
+        "challenge": "named_oracle",
+        "status": "stale"
+      },
+      {
+        "dimension": "verification",
+        "challenge": "independent_acceptance",
+        "status": "stale"
+      },
+      {
+        "dimension": "authority",
+        "challenge": "named_owner",
+        "status": "stale"
+      },
+      {
+        "dimension": "authority",
+        "challenge": "enforced_scope",
+        "status": "stale"
+      },
+      {
+        "dimension": "operations",
+        "challenge": "named_responder",
+        "status": "stale"
+      },
+      {
+        "dimension": "operations",
+        "challenge": "event_reconciliation",
+        "status": "stale"
+      },
+      {
+        "dimension": "people",
+        "challenge": "named_accountable_human",
+        "status": "stale"
+      },
+      {
+        "dimension": "people",
+        "challenge": "demonstrated_handoff",
+        "status": "stale"
+      },
+      {
+        "dimension": "economics",
+        "challenge": "cost_owner",
+        "status": "stale"
+      },
+      {
+        "dimension": "economics",
+        "challenge": "complete_cost_boundary",
+        "status": "stale"
+      }
+    ],
+    "disposition": "not_ready",
+    "authorised": false
+  }
+}

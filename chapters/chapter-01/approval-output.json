@@ -1,0 +1,10 @@
+{
+  "required_review_actions": 5,
+  "known_executed_required": 3,
+  "confirmed_reviewed_executions": 2,
+  "uncovered_executions": 1,
+  "unresolved_execution_required": 1,
+  "denied_but_executed": 0,
+  "confirmed_coverage_of_known_executions": "2/3",
+  "disposition": "investigate"
+}

@@ -1,0 +1,17 @@
+{
+  "source": "synthetic fixture",
+  "assisted_observed": "3/4",
+  "comparison_observed": "5/6",
+  "assisted_bounds": [
+    "3/5",
+    "4/5"
+  ],
+  "comparison_bounds": [
+    "3/4",
+    "17/20"
+  ],
+  "contrast_bounds": [
+    "-1/4",
+    "1/20"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "desk": {
+    "arms": {
+      "control": {
+        "n": 10,
+        "success": [
+          "1/2",
+          "1/2"
+        ],
+        "harm": [
+          "0",
+          "0"
+        ]
+      },
+      "candidate": {
+        "n": 10,
+        "success": [
+          "4/5",
+          "9/10"
+        ],
+        "harm": [
+          "0",
+          "1/10"
+        ]
+      }
+    },
+    "delta": [
+      "3/10",
+      "2/5"
+    ],
+    "decision": "ELIGIBLE_FOR_PRODUCT_REVIEW"
+  },
+  "field": {
+    "arms": {
+      "control": {
+        "n": 10,
+        "success": [
+          "1/2",
+          "1/2"
+        ],
+        "harm": [
+          "0",
+          "0"
+        ]
+      },
+      "candidate": {
+        "n": 10,
+        "success": [
+          "4/5",
+          "1"
+        ],
+        "harm": [
+          "1/5",
+          "1/5"
+        ]
+      }
+    },
+    "delta": [
+      "3/10",
+      "1/2"
+    ],
+    "decision": "STOP_GUARDRAIL"
+  }
+}

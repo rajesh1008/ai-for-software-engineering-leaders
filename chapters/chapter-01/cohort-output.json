@@ -1,0 +1,55 @@
+{
+  "cells": {
+    "access/post": {
+      "n": 20,
+      "immature": 0,
+      "confirmed_failed": 3,
+      "unresolved_only": 1,
+      "rate": 0.15,
+      "worst_case": 0.2,
+      "wilson95_naive": [
+        0.05236874589621804,
+        0.3604188647407503
+      ]
+    },
+    "access/pre": {
+      "n": 20,
+      "immature": 0,
+      "confirmed_failed": 2,
+      "unresolved_only": 0,
+      "rate": 0.1,
+      "worst_case": 0.1,
+      "wilson95_naive": [
+        0.027866481213769084,
+        0.3010336452284804
+      ]
+    },
+    "comparison/post": {
+      "n": 20,
+      "immature": 0,
+      "confirmed_failed": 2,
+      "unresolved_only": 0,
+      "rate": 0.1,
+      "worst_case": 0.1,
+      "wilson95_naive": [
+        0.027866481213769084,
+        0.3010336452284804
+      ]
+    },
+    "comparison/pre": {
+      "n": 20,
+      "immature": 0,
+      "confirmed_failed": 2,
+      "unresolved_only": 0,
+      "rate": 0.1,
+      "worst_case": 0.1,
+      "wilson95_naive": [
+        0.027866481213769084,
+        0.3010336452284804
+      ]
+    }
+  },
+  "out_of_window_links": 1,
+  "descriptive_did_pp": 4.999999999999999,
+  "evidence": "synthetic, naive intervals assume independent releases; no causal conclusion"
+}

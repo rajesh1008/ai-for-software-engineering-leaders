@@ -1,0 +1,64 @@
+{
+  "provenance": "synthetic reconstruction; no real telemetry or model calls",
+  "quarters": {
+    "1": {
+      "merged": 1400,
+      "deployments": 7000,
+      "accepted_suggestions": 0,
+      "mean_cycle": 103.0,
+      "mean_review": 19.0,
+      "rework": 0.1,
+      "cfr": 0.052,
+      "cfr_wilson": [
+        0.04704012629931179,
+        0.057451310739001955
+      ]
+    },
+    "2": {
+      "merged": 1400,
+      "deployments": 7000,
+      "accepted_suggestions": 0,
+      "mean_cycle": 102.0,
+      "mean_review": 20.0,
+      "rework": 0.11,
+      "cfr": 0.05,
+      "cfr_wilson": [
+        0.045136662577330386,
+        0.055356968376332985
+      ]
+    },
+    "3": {
+      "merged": 1400,
+      "deployments": 7000,
+      "accepted_suggestions": 0,
+      "mean_cycle": 100.0,
+      "mean_review": 19.99,
+      "rework": 0.12,
+      "cfr": 0.05,
+      "cfr_wilson": [
+        0.045136662577330386,
+        0.055356968376332985
+      ]
+    },
+    "4": {
+      "merged": 1400,
+      "deployments": 7000,
+      "accepted_suggestions": 52500,
+      "mean_cycle": 91.0,
+      "mean_review": 23.99,
+      "rework": 0.15,
+      "cfr": 0.071,
+      "cfr_wilson": [
+        0.0652159552219059,
+        0.07725463962058648
+      ]
+    }
+  },
+  "paired_team_bootstrap": {
+    "equal_team_delta": 0.020999999999999998,
+    "lower": 0.02042857142857143,
+    "upper": 0.021571428571428564,
+    "draws": 4000,
+    "seed": 53
+  }
+}

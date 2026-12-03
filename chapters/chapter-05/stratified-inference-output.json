@@ -1,0 +1,22 @@
+{
+  "cluster": {
+    "estimate": "1",
+    "neyman_variance": "9/2",
+    "se": 2.1213203435596424,
+    "welch_df": 2.0,
+    "observed": "1",
+    "allocations": 36,
+    "extreme": 26,
+    "p": "13/18"
+  },
+  "individual": {
+    "estimate": "-7/5",
+    "neyman_variance": "613/50",
+    "se": 3.5014282800023193,
+    "welch_df": 2.8526887556984466,
+    "observed": "-7/5",
+    "allocations": 36,
+    "extreme": 26,
+    "p": "13/18"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "synthetic": true,
+  "model_calls": 0,
+  "retrieved": [
+    "valid"
+  ],
+  "raw_candidates": {
+    "summary": "{\"pipeline\":{\"value\":\"failed\",\"revision\":\"a\",\"field\":\"pipeline\"},\"review\":{\"value\":\"approved\",\"revision\":\"b\",\"field\":\"review\"}}",
+    "unknowns": "{\"pipeline\":{\"value\":\"failed\",\"revision\":\"b\",\"field\":\"pipeline\"},\"review\":{\"value\":\"changes_requested\",\"revision\":\"b\",\"field\":\"review\"},\"incident\":{\"value\":null,\"revision\":\"b\",\"field\":\"incident\"}}",
+    "evidence": "{\"pipeline\":{\"value\":\"failed\",\"revision\":\"b\",\"field\":\"pipeline\"},\"pipeline\":{\"value\":\"passed\",\"revision\":\"b\",\"field\":\"pipeline\"}}"
+  },
+  "scores": {
+    "summary": {
+      "parse_valid": true,
+      "opportunities": 3,
+      "value_matches": 1,
+      "provenance_matches": 0,
+      "supported": 0,
+      "abstentions": 0,
+      "verdicts": {
+        "pipeline": "provenance_mismatch",
+        "review": "value_mismatch",
+        "incident": "missing_output"
+      }
+    },
+    "unknowns": {
+      "parse_valid": true,
+      "opportunities": 3,
+      "value_matches": 2,
+      "provenance_matches": 2,
+      "supported": 2,
+      "abstentions": 1,
+      "verdicts": {
+        "pipeline": "supported_exact_value",
+        "review": "supported_exact_value",
+        "incident": "appropriate_abstention"
+      }
+    },
+    "evidence": {
+      "parse_valid": false,
+      "opportunities": 3,
+      "value_matches": 0,
+      "provenance_matches": 0,
+      "supported": 0,
+      "abstentions": 0,
+      "verdicts": {
+        "pipeline": "invalid_response",
+        "review": "invalid_response",
+        "incident": "invalid_response"
+      }
+    }
+  },
+  "thresholds": {
+    "0.5": {
+      "eligible": 8,
+      "accepted": 8,
+      "errors": 3,
+      "coverage": 1.0,
+      "selective_error": 0.375,
+      "unconditional_accepted_error": 0.375,
+      "brier": 0.25625
+    },
+    "0.8": {
+      "eligible": 8,
+      "accepted": 4,
+      "errors": 1,
+      "coverage": 0.5,
+      "selective_error": 0.25,
+      "unconditional_accepted_error": 0.125,
+      "brier": 0.25625
+    },
+    "1": {
+      "eligible": 8,
+      "accepted": 0,
+      "errors": 0,
+      "coverage": 0.0,
+      "selective_error": null,
+      "unconditional_accepted_error": 0.0,
+      "brier": 0.25625
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "comparison": {
+    "periods": {
+      "before": {
+        "items": 40,
+        "prs": 40,
+        "review_coverage": 1.0
+      },
+      "after": {
+        "items": 40,
+        "prs": 60,
+        "review_coverage": null
+      }
+    },
+    "changed_strategy": [
+      "A"
+    ],
+    "comparable_pr_count": false,
+    "causal_claim": false
+  },
+  "promotion": [
+    "applied",
+    "already_applied",
+    "stale"
+  ],
+  "target": [
+    "candidate1",
+    2
+  ],
+  "receipt_count": 1
+}

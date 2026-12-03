@@ -1,0 +1,27 @@
+{
+  "correct": {
+    "disposition": "eligible for review",
+    "eligible": true,
+    "changed": [
+      "returns.py"
+    ],
+    "affected": [
+      "checkout-api",
+      "contract-suite",
+      "returns.py",
+      "support-ui"
+    ],
+    "execution_authorised": false,
+    "main_unchanged": true
+  },
+  "stale": {
+    "disposition": "requirement mismatch",
+    "eligible": false,
+    "main_unchanged": true
+  },
+  "extra": {
+    "disposition": "write scope mismatch",
+    "eligible": false,
+    "main_unchanged": true
+  }
+}

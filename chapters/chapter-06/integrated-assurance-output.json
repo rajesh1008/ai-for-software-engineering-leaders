@@ -1,0 +1,42 @@
+{
+  "synthetic": true,
+  "initial": {
+    "intelligence": "ready",
+    "review-test": "ready",
+    "migration": "ready",
+    "assistant": "ready"
+  },
+  "projection": {
+    "claim_id": "review_test_evidence_ready",
+    "artifact_sha256": "39bcd95dcb7b0bf2f1ba7b82662458c6eeaf6ffc625c842c58bf451a4c6c9222",
+    "trace": {
+      "scope": "demo",
+      "subject": "ea75445df8473f79cb9da612eed4156d14679d3c71b6c2a2064539a8b2a630d4",
+      "policy": "p3",
+      "changes": [
+        {
+          "change_ref": "C1",
+          "origin": "agent_recorded"
+        },
+        {
+          "change_ref": "C2",
+          "origin": "mixed"
+        }
+      ],
+      "review_disposition": "eligible_for_release_review"
+    },
+    "audience": "client-demo"
+  },
+  "reservation": {
+    "state": "reserved_not_delivered",
+    "report_id": "d7238fa99cf3516ab8b9a0165682fa811daecf6cd870b5d9e2ef4f033a1ec575",
+    "projection_digest": "de13971f7d4af379f366d9862ee97cb5c30a77fa0ff3938d9d0a55e4c4efbe91"
+  },
+  "new_reservation_after_cutoff_denied": true,
+  "retry": {
+    "state": "historical_receipt_only",
+    "report_id": "d7238fa99cf3516ab8b9a0165682fa811daecf6cd870b5d9e2ef4f033a1ec575"
+  },
+  "external_delivery": false,
+  "model_calls": 0
+}

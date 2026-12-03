@@ -1,0 +1,44 @@
+{
+  "item_minutes_by_state": {
+    "active": 135,
+    "blocked": 140,
+    "review_wait": 110,
+    "incident_rework": 35,
+    "unknown": 30
+  },
+  "total_item_minutes": 450,
+  "blocked_by_dependency_status": {
+    "recorded": 70,
+    "unrecorded": 70
+  },
+  "proposal_dispositions": {
+    "accepted": 1,
+    "edited_then_accepted": 2,
+    "discarded": 1,
+    "pending": 1,
+    "unknown": 1
+  },
+  "role_mix": {
+    "developer": {
+      "understand": 3,
+      "implement": 4,
+      "verify": 2,
+      "coordinate": 1
+    },
+    "reviewer": {
+      "understand": 2,
+      "verify": 5,
+      "coordinate": 2,
+      "wait": 1
+    },
+    "keeper": {
+      "understand": 4,
+      "verify": 3,
+      "coordinate": 1,
+      "wait": 1,
+      "unknown": 1
+    }
+  },
+  "person_minutes_inferred": false,
+  "causal_estimate": false
+}

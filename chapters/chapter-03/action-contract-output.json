@@ -1,0 +1,36 @@
+{
+  "synthetic": true,
+  "outcomes": [
+    "response_lost_after_commit",
+    {
+      "status": "historical_effect_confirmed",
+      "receipt_revision": 8,
+      "receipt_label": "needs-review",
+      "current_revision": 8,
+      "current_label": "needs-review",
+      "still_current": true
+    },
+    {
+      "status": "replayed_receipt",
+      "target": "pr-17",
+      "revision": 8,
+      "label": "needs-review"
+    },
+    "revision precondition",
+    {
+      "status": "committed",
+      "target": "pr-17",
+      "revision": 9,
+      "label": "triaged"
+    },
+    {
+      "status": "historical_effect_confirmed",
+      "receipt_revision": 8,
+      "receipt_label": "needs-review",
+      "current_revision": 9,
+      "current_label": "triaged",
+      "still_current": false
+    }
+  ],
+  "receipts": 2
+}

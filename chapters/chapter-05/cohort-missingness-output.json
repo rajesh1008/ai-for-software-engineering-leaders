@@ -1,0 +1,36 @@
+{
+  "baseline": {
+    "coverage": 1.0,
+    "observed_rate": 0.12,
+    "lower": 0.12,
+    "upper": 0.12,
+    "complete": true
+  },
+  "complete_followup": {
+    "coverage": 1.0,
+    "observed_rate": 0.26,
+    "lower": 0.26,
+    "upper": 0.26,
+    "complete": true
+  },
+  "complete_change": {
+    "lower_change": 0.14,
+    "upper_change": 0.14,
+    "equal_team_change": -0.02,
+    "fixed_baseline_weight_change": -0.02
+  },
+  "incomplete_followup": {
+    "coverage": 0.4,
+    "observed_rate": 0.23,
+    "lower": 0.092,
+    "upper": 0.692,
+    "complete": false
+  },
+  "incomplete_change": {
+    "lower_change": -0.028,
+    "upper_change": 0.572,
+    "equal_team_change": null,
+    "fixed_baseline_weight_change": null
+  },
+  "stale_export_eligible": false
+}

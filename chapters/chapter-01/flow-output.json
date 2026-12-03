@@ -1,0 +1,337 @@
+{
+  "smooth": {
+    "arrivals": 10,
+    "completed": 10,
+    "open_at_cut": 0,
+    "busy_fraction": 0.75,
+    "mean_projected_wait": 0.0,
+    "mean_completed_wait": 0.0,
+    "drain_at": 19.5,
+    "records": [
+      {
+        "key": "0",
+        "arrival": 0,
+        "start": 0.0,
+        "finish": 1.5,
+        "wait": 0.0
+      },
+      {
+        "key": "1",
+        "arrival": 2,
+        "start": 2,
+        "finish": 3.5,
+        "wait": 0
+      },
+      {
+        "key": "2",
+        "arrival": 4,
+        "start": 4,
+        "finish": 5.5,
+        "wait": 0
+      },
+      {
+        "key": "3",
+        "arrival": 6,
+        "start": 6,
+        "finish": 7.5,
+        "wait": 0
+      },
+      {
+        "key": "4",
+        "arrival": 8,
+        "start": 8,
+        "finish": 9.5,
+        "wait": 0
+      },
+      {
+        "key": "5",
+        "arrival": 10,
+        "start": 10,
+        "finish": 11.5,
+        "wait": 0
+      },
+      {
+        "key": "6",
+        "arrival": 12,
+        "start": 12,
+        "finish": 13.5,
+        "wait": 0
+      },
+      {
+        "key": "7",
+        "arrival": 14,
+        "start": 14,
+        "finish": 15.5,
+        "wait": 0
+      },
+      {
+        "key": "8",
+        "arrival": 16,
+        "start": 16,
+        "finish": 17.5,
+        "wait": 0
+      },
+      {
+        "key": "9",
+        "arrival": 18,
+        "start": 18,
+        "finish": 19.5,
+        "wait": 0
+      }
+    ]
+  },
+  "burst": {
+    "arrivals": 10,
+    "completed": 10,
+    "open_at_cut": 0,
+    "busy_fraction": 0.75,
+    "mean_projected_wait": 6.75,
+    "mean_completed_wait": 6.75,
+    "drain_at": 15.0,
+    "records": [
+      {
+        "key": "0",
+        "arrival": 0,
+        "start": 0.0,
+        "finish": 1.5,
+        "wait": 0.0
+      },
+      {
+        "key": "1",
+        "arrival": 0,
+        "start": 1.5,
+        "finish": 3.0,
+        "wait": 1.5
+      },
+      {
+        "key": "2",
+        "arrival": 0,
+        "start": 3.0,
+        "finish": 4.5,
+        "wait": 3.0
+      },
+      {
+        "key": "3",
+        "arrival": 0,
+        "start": 4.5,
+        "finish": 6.0,
+        "wait": 4.5
+      },
+      {
+        "key": "4",
+        "arrival": 0,
+        "start": 6.0,
+        "finish": 7.5,
+        "wait": 6.0
+      },
+      {
+        "key": "5",
+        "arrival": 0,
+        "start": 7.5,
+        "finish": 9.0,
+        "wait": 7.5
+      },
+      {
+        "key": "6",
+        "arrival": 0,
+        "start": 9.0,
+        "finish": 10.5,
+        "wait": 9.0
+      },
+      {
+        "key": "7",
+        "arrival": 0,
+        "start": 10.5,
+        "finish": 12.0,
+        "wait": 10.5
+      },
+      {
+        "key": "8",
+        "arrival": 0,
+        "start": 12.0,
+        "finish": 13.5,
+        "wait": 12.0
+      },
+      {
+        "key": "9",
+        "arrival": 0,
+        "start": 13.5,
+        "finish": 15.0,
+        "wait": 13.5
+      }
+    ]
+  },
+  "overload": {
+    "arrivals": 20,
+    "completed": 13,
+    "open_at_cut": 7,
+    "busy_fraction": 1.0,
+    "mean_projected_wait": 4.75,
+    "mean_completed_wait": 3.0,
+    "drain_at": 30.0,
+    "records": [
+      {
+        "key": "0",
+        "arrival": 0,
+        "start": 0.0,
+        "finish": 1.5,
+        "wait": 0.0
+      },
+      {
+        "key": "1",
+        "arrival": 1,
+        "start": 1.5,
+        "finish": 3.0,
+        "wait": 0.5
+      },
+      {
+        "key": "2",
+        "arrival": 2,
+        "start": 3.0,
+        "finish": 4.5,
+        "wait": 1.0
+      },
+      {
+        "key": "3",
+        "arrival": 3,
+        "start": 4.5,
+        "finish": 6.0,
+        "wait": 1.5
+      },
+      {
+        "key": "4",
+        "arrival": 4,
+        "start": 6.0,
+        "finish": 7.5,
+        "wait": 2.0
+      },
+      {
+        "key": "5",
+        "arrival": 5,
+        "start": 7.5,
+        "finish": 9.0,
+        "wait": 2.5
+      },
+      {
+        "key": "6",
+        "arrival": 6,
+        "start": 9.0,
+        "finish": 10.5,
+        "wait": 3.0
+      },
+      {
+        "key": "7",
+        "arrival": 7,
+        "start": 10.5,
+        "finish": 12.0,
+        "wait": 3.5
+      },
+      {
+        "key": "8",
+        "arrival": 8,
+        "start": 12.0,
+        "finish": 13.5,
+        "wait": 4.0
+      },
+      {
+        "key": "9",
+        "arrival": 9,
+        "start": 13.5,
+        "finish": 15.0,
+        "wait": 4.5
+      },
+      {
+        "key": "10",
+        "arrival": 10,
+        "start": 15.0,
+        "finish": 16.5,
+        "wait": 5.0
+      },
+      {
+        "key": "11",
+        "arrival": 11,
+        "start": 16.5,
+        "finish": 18.0,
+        "wait": 5.5
+      },
+      {
+        "key": "12",
+        "arrival": 12,
+        "start": 18.0,
+        "finish": 19.5,
+        "wait": 6.0
+      },
+      {
+        "key": "13",
+        "arrival": 13,
+        "start": 19.5,
+        "finish": 21.0,
+        "wait": 6.5
+      },
+      {
+        "key": "14",
+        "arrival": 14,
+        "start": 21.0,
+        "finish": 22.5,
+        "wait": 7.0
+      },
+      {
+        "key": "15",
+        "arrival": 15,
+        "start": 22.5,
+        "finish": 24.0,
+        "wait": 7.5
+      },
+      {
+        "key": "16",
+        "arrival": 16,
+        "start": 24.0,
+        "finish": 25.5,
+        "wait": 8.0
+      },
+      {
+        "key": "17",
+        "arrival": 17,
+        "start": 25.5,
+        "finish": 27.0,
+        "wait": 8.5
+      },
+      {
+        "key": "18",
+        "arrival": 18,
+        "start": 27.0,
+        "finish": 28.5,
+        "wait": 9.0
+      },
+      {
+        "key": "19",
+        "arrival": 19,
+        "start": 28.5,
+        "finish": 30.0,
+        "wait": 9.5
+      }
+    ]
+  },
+  "capacity": {
+    "0": {
+      "net_hours": 10,
+      "realised_capacity_value": 0,
+      "net_economic_value": -600
+    },
+    "0.25": {
+      "net_hours": 10,
+      "realised_capacity_value": 250.0,
+      "net_economic_value": -350.0
+    },
+    "0.6": {
+      "net_hours": 10,
+      "realised_capacity_value": 600.0,
+      "net_economic_value": 0.0
+    },
+    "1": {
+      "net_hours": 10,
+      "realised_capacity_value": 1000,
+      "net_economic_value": 400
+    }
+  }
+}

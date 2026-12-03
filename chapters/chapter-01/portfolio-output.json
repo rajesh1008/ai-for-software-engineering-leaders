@@ -1,0 +1,44 @@
+{
+  "periods": {
+    "before": {
+      "raw_lower": "33/50",
+      "raw_upper": "37/50",
+      "standard_lower": "3/4",
+      "standard_upper": "4/5",
+      "good_per_hour": "33/140",
+      "by_stratum": {
+        "routine": [
+          "9/10",
+          "9/10"
+        ],
+        "complex": [
+          "3/5",
+          "7/10"
+        ]
+      }
+    },
+    "after": {
+      "raw_lower": "39/50",
+      "raw_upper": "21/25",
+      "standard_lower": "27/40",
+      "standard_upper": "3/4",
+      "good_per_hour": "78/185",
+      "by_stratum": {
+        "routine": [
+          "17/20",
+          "9/10"
+        ],
+        "complex": [
+          "1/2",
+          "3/5"
+        ]
+      }
+    }
+  },
+  "raw_confirmed_delta": "3/25",
+  "standard_confirmed_delta": "-3/40",
+  "standard_delta_bounds": [
+    "-1/8",
+    "0"
+  ]
+}

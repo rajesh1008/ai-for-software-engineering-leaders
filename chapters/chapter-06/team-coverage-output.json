@@ -1,0 +1,51 @@
+{
+  "candidate_team_view": {
+    "Complete": {
+      "observed_acceptances": 21,
+      "status": "eligible_for_review"
+    },
+    "Partial": {
+      "status": "withheld"
+    },
+    "Small": {
+      "status": "withheld"
+    }
+  },
+  "release_authority": false,
+  "restricted_quality": {
+    "inventory": {
+      "eligible": 16,
+      "missing": 1,
+      "observed": 14,
+      "positive_contributors": 14,
+      "supported": 15,
+      "unsupported": 1
+    },
+    "teams": {
+      "Complete": {
+        "eligible": 6,
+        "missing": 0,
+        "observed": 6,
+        "positive_contributors": 6,
+        "supported": 6,
+        "unsupported": 0
+      },
+      "Partial": {
+        "eligible": 6,
+        "missing": 1,
+        "observed": 4,
+        "positive_contributors": 4,
+        "supported": 5,
+        "unsupported": 1
+      },
+      "Small": {
+        "eligible": 4,
+        "missing": 0,
+        "observed": 4,
+        "positive_contributors": 4,
+        "supported": 4,
+        "unsupported": 0
+      }
+    }
+  }
+}

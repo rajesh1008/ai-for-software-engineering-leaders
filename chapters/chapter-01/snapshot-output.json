@@ -1,0 +1,8 @@
+{
+  "unchanged": "MATCH_ONLY_RECHECK_CURRENT_GATES",
+  "new_revision_same_counts": "REASSESS_CHANGED_EVIDENCE_OR_SCOPE",
+  "late_event": "PAUSE_AND_ESCALATE",
+  "scope_changed": "REASSESS_CHANGED_EVIDENCE_OR_SCOPE",
+  "policy_changed": "REASSESS_CHANGED_EVIDENCE_OR_SCOPE",
+  "no_approval": "NO_MATCHING_APPROVAL"
+}

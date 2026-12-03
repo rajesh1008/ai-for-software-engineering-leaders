@@ -1,0 +1,233 @@
+{
+  "fixture": "synthetic",
+  "slots": [
+    {
+      "person": "P0",
+      "day": 1,
+      "tick": 0,
+      "role": "developer",
+      "period": "ordinary",
+      "activity": "understand",
+      "agent_running": true
+    },
+    {
+      "person": "P1",
+      "day": 1,
+      "tick": 0,
+      "role": "reviewer",
+      "period": "ordinary",
+      "activity": "understand",
+      "agent_running": false
+    },
+    {
+      "person": "P2",
+      "day": 1,
+      "tick": 0,
+      "role": "maintainer",
+      "period": "ordinary",
+      "activity": "understand",
+      "agent_running": false
+    },
+    {
+      "person": "P0",
+      "day": 1,
+      "tick": 1,
+      "role": "developer",
+      "period": "ordinary",
+      "activity": "understand",
+      "agent_running": false
+    },
+    {
+      "person": "P1",
+      "day": 1,
+      "tick": 1,
+      "role": "reviewer",
+      "period": "ordinary",
+      "activity": "implement",
+      "agent_running": false
+    },
+    {
+      "person": "P2",
+      "day": 1,
+      "tick": 1,
+      "role": "maintainer",
+      "period": "ordinary",
+      "activity": "implement",
+      "agent_running": true
+    },
+    {
+      "person": "P0",
+      "day": 1,
+      "tick": 2,
+      "role": "developer",
+      "period": "ordinary",
+      "activity": "implement",
+      "agent_running": false
+    },
+    {
+      "person": "P1",
+      "day": 1,
+      "tick": 2,
+      "role": "reviewer",
+      "period": "ordinary",
+      "activity": "verify",
+      "agent_running": false
+    },
+    {
+      "person": "P2",
+      "day": 1,
+      "tick": 2,
+      "role": "maintainer",
+      "period": "ordinary",
+      "activity": "verify",
+      "agent_running": false
+    },
+    {
+      "person": "P0",
+      "day": 1,
+      "tick": 3,
+      "role": "developer",
+      "period": "ordinary",
+      "activity": "coordinate",
+      "agent_running": false
+    },
+    {
+      "person": "P1",
+      "day": 1,
+      "tick": 3,
+      "role": "reviewer",
+      "period": "ordinary",
+      "activity": "coordinate",
+      "agent_running": false
+    },
+    {
+      "person": "P2",
+      "day": 1,
+      "tick": 3,
+      "role": "maintainer",
+      "period": "ordinary",
+      "activity": "wait",
+      "agent_running": false
+    },
+    {
+      "person": "P0",
+      "day": 8,
+      "tick": 4,
+      "role": "developer",
+      "period": "release",
+      "activity": "implement",
+      "agent_running": false
+    },
+    {
+      "person": "P1",
+      "day": 8,
+      "tick": 4,
+      "role": "reviewer",
+      "period": "release",
+      "activity": "implement",
+      "agent_running": true
+    },
+    {
+      "person": "P2",
+      "day": 8,
+      "tick": 4,
+      "role": "maintainer",
+      "period": "release",
+      "activity": "verify",
+      "agent_running": false
+    },
+    {
+      "person": "P0",
+      "day": 8,
+      "tick": 5,
+      "role": "developer",
+      "period": "release",
+      "activity": "verify",
+      "agent_running": false
+    },
+    {
+      "person": "P1",
+      "day": 8,
+      "tick": 5,
+      "role": "reviewer",
+      "period": "release",
+      "activity": "verify",
+      "agent_running": false
+    },
+    {
+      "person": "P2",
+      "day": 8,
+      "tick": 5,
+      "role": "maintainer",
+      "period": "release",
+      "activity": "verify",
+      "agent_running": false
+    },
+    {
+      "person": "P0",
+      "day": 8,
+      "tick": 6,
+      "role": "developer",
+      "period": "release",
+      "activity": "verify",
+      "agent_running": true
+    },
+    {
+      "person": "P1",
+      "day": 8,
+      "tick": 6,
+      "role": "reviewer",
+      "period": "release",
+      "activity": "unknown",
+      "agent_running": false
+    }
+  ],
+  "result": {
+    "periods": {
+      "ordinary": {
+        "scheduled": 12,
+        "known": 12,
+        "target": 2,
+        "missing": 0,
+        "complete_case": "1/6",
+        "lower": "1/6",
+        "upper": "1/6",
+        "mix": {
+          "coordinate": 2,
+          "implement": 3,
+          "understand": 4,
+          "unknown": 0,
+          "verify": 2,
+          "wait": 1
+        }
+      },
+      "release": {
+        "scheduled": 8,
+        "known": 7,
+        "target": 5,
+        "missing": 1,
+        "complete_case": "5/7",
+        "lower": "5/8",
+        "upper": "3/4",
+        "mix": {
+          "coordinate": 0,
+          "implement": 2,
+          "understand": 0,
+          "unknown": 1,
+          "verify": 5,
+          "wait": 0
+        }
+      }
+    },
+    "scheduled": 20,
+    "known": 19,
+    "observed_person_minutes": 95,
+    "agent_running_slots": 4,
+    "naive": "7/19",
+    "standardised": "29/105",
+    "lower": "31/120",
+    "upper": "17/60",
+    "causal_estimate": false,
+    "population_inference": false
+  }
+}

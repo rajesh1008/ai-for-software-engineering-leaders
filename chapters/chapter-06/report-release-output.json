@@ -1,0 +1,104 @@
+{
+  "synthetic": true,
+  "model_calls": 0,
+  "internal_report": {
+    "schema": "report-v1",
+    "scope": "s1",
+    "revision": "r1",
+    "cutoff": 20,
+    "policy": "p1",
+    "contract": "3c0b657f548817e32e7f5a44ac6613cbd9d1efb19adc63adc94b720c724e1534",
+    "rows": [
+      {
+        "field": "change",
+        "status": "ready",
+        "sources": [
+          {
+            "source": "repo",
+            "state": "pass",
+            "receipt": "change-repo"
+          },
+          {
+            "source": "warehouse",
+            "state": "pass",
+            "receipt": "change-warehouse"
+          }
+        ]
+      },
+      {
+        "field": "reliability",
+        "status": "unknown",
+        "sources": [
+          {
+            "source": "deploy",
+            "state": "pass",
+            "receipt": "reliability-deploy"
+          },
+          {
+            "source": "incident",
+            "state": "late",
+            "receipt": null
+          }
+        ]
+      },
+      {
+        "field": "review",
+        "status": "red",
+        "sources": [
+          {
+            "source": "review-api",
+            "state": "fail",
+            "receipt": "review-review-api"
+          },
+          {
+            "source": "warehouse",
+            "state": "pass",
+            "receipt": "review-warehouse"
+          }
+        ]
+      }
+    ]
+  },
+  "first": {
+    "request": "A",
+    "report_digest": "bcf741d090ad772de70928261d4d6fd02d29a5bfc167dbedd77f7d58be4b1503",
+    "policy": "p1",
+    "claims": [
+      {
+        "claim_id": "delivery",
+        "state": "eligible_for_review"
+      },
+      {
+        "claim_id": "reliability",
+        "state": "withheld"
+      },
+      {
+        "claim_id": "review",
+        "state": "withheld"
+      }
+    ],
+    "status": "recorded_for_delivery"
+  },
+  "second": {
+    "request": "B",
+    "report_digest": "bcf741d090ad772de70928261d4d6fd02d29a5bfc167dbedd77f7d58be4b1503",
+    "policy": "p1",
+    "claims": [
+      {
+        "claim_id": "delivery",
+        "state": "eligible_for_review"
+      },
+      {
+        "claim_id": "reliability",
+        "state": "withheld"
+      },
+      {
+        "claim_id": "review",
+        "state": "withheld"
+      }
+    ],
+    "status": "recorded_for_delivery"
+  },
+  "third": "withheld",
+  "recorded_receipts": 2
+}

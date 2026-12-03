@@ -1,0 +1,22 @@
+{
+  "old": {
+    "eligible": false,
+    "bytes": 53,
+    "manifest_digest": "a006714b3b79ffd9ce96b848ae143c825367d11e3b6ec5dff0bbe1132b0e4ad6"
+  },
+  "partial": {
+    "eligible": false,
+    "bytes": 53,
+    "manifest_digest": "203b80914699d52099ccf3012faf194cc9b854880fa3b8b845debce597893c38"
+  },
+  "coordinated": {
+    "eligible": true,
+    "bytes": 53,
+    "manifest_digest": "1d8e313b0692cd14bfee8025057a711ee02697b2314dfdd5528b57b323d62c48"
+  },
+  "affected": [
+    "checkout:consumer",
+    "returns:policy"
+  ],
+  "budget_used": 5
+}

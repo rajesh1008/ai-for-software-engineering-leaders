@@ -1,0 +1,22 @@
+{
+  "initial": {
+    "gross_hours": 180,
+    "confirmed_incremental_hours": 120,
+    "unresolved_hours": 40,
+    "net_hours_lower": 20,
+    "net_hours_upper": 60,
+    "opportunity_gbp_lower": "-1500.00",
+    "opportunity_gbp_upper": "500.00",
+    "scope": "synthetic conditional accounting bounds; no causal inference or cash-saving claim"
+  },
+  "resolved": {
+    "gross_hours": 180,
+    "confirmed_incremental_hours": 160,
+    "unresolved_hours": 0,
+    "net_hours_lower": 20,
+    "net_hours_upper": 20,
+    "opportunity_gbp_lower": "-1500.00",
+    "opportunity_gbp_upper": "-1500.00",
+    "scope": "synthetic conditional accounting bounds; no causal inference or cash-saving claim"
+  }
+}

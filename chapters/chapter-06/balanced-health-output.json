@@ -1,0 +1,38 @@
+{
+  "before": {
+    "delivery": "3/5",
+    "customer": [
+      "12/25",
+      "93/100"
+    ],
+    "failure": "1/25",
+    "flow": "1/2",
+    "review_share": "1/5",
+    "experience": [
+      "7/10",
+      "9/10"
+    ],
+    "cost_per_verified_customer_success": "250"
+  },
+  "after": {
+    "delivery": "4/5",
+    "customer": [
+      "51/100",
+      "91/100"
+    ],
+    "failure": "1/10",
+    "flow": "2/5",
+    "review_share": "5/14",
+    "experience": [
+      "2/5",
+      "4/5"
+    ],
+    "cost_per_verified_customer_success": "14000/51"
+  },
+  "review_status": "INVESTIGATE",
+  "reasons": [
+    "customer improvement not established by bounds",
+    "stability deterioration",
+    "experience non-deterioration not established by bounds"
+  ]
+}

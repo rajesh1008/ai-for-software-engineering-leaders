@@ -1,0 +1,158 @@
+{
+  "synthetic": true,
+  "period": [
+    "2026-07-01",
+    "2026-08-01"
+  ],
+  "as_of": "2026-08-15",
+  "delivery": {
+    "eligible": 4,
+    "released": 3,
+    "unreleased": [
+      "w4"
+    ],
+    "released_median_days": "9",
+    "mature_complete": 2,
+    "immature_or_unknown": [
+      "w3"
+    ],
+    "identified_rework_hours": "6",
+    "all_outcomes_known": false
+  },
+  "events": {
+    "identified_totals": {
+      "incidents:USD": "2000",
+      "incidents:hours": "6",
+      "rework:hours": "6"
+    },
+    "unknown_originals": [
+      "credit-note-D"
+    ],
+    "unallocated_share": {},
+    "complete": false
+  },
+  "incident_baseline": {
+    "exposure_service_days": 100,
+    "counts": {
+      "critical": 0,
+      "major": 1,
+      "minor": 1,
+      "unknown": 0
+    },
+    "incidents_per_100_service_days": "2",
+    "severity_complete": true
+  },
+  "incident_candidate": {
+    "exposure_service_days": 200,
+    "counts": {
+      "critical": 1,
+      "major": 0,
+      "minor": 1,
+      "unknown": 1
+    },
+    "incidents_per_100_service_days": "3/2",
+    "severity_complete": false
+  },
+  "risk": {
+    "pairs": {
+      "low": {
+        "exposure": 100,
+        "before": "1400",
+        "after": "900",
+        "conditional_reduction": "500"
+      },
+      "adverse": {
+        "exposure": 100,
+        "before": "1400",
+        "after": "1900",
+        "conditional_reduction": "-500"
+      },
+      "unresolved": {
+        "exposure": 100,
+        "before": "1000",
+        "after": null,
+        "conditional_reduction": null
+      }
+    },
+    "known_pair_range": [
+      "-500",
+      "500"
+    ],
+    "all_pairs_known": false,
+    "causal_claim_authorised": false
+  },
+  "seats": {
+    "purchased": 40,
+    "entitled": 36,
+    "active": 24,
+    "committed_cost": "3000",
+    "cost_per_active": "125",
+    "next_period_contract_delta": "600",
+    "alternative_operationally_validated": false,
+    "renewal_authorised": false
+  },
+  "legacy": {
+    "conditional_benefit_USD": 12000,
+    "implementation_verification_transition_USD": 10500,
+    "conditional_surplus_USD": 1500,
+    "required_check": "unknown",
+    "release_authorised": false
+  },
+  "joint_only_days": {
+    "cell_counts": {
+      "00": 1,
+      "01": 0,
+      "10": 0,
+      "11": 1
+    },
+    "cell_missing_outcomes": {
+      "00": 0,
+      "01": 0,
+      "10": 0,
+      "11": 0
+    },
+    "cell_cost_means": {
+      "00": "10",
+      "01": null,
+      "10": null,
+      "11": "6"
+    },
+    "joint_cost_reduction": "4",
+    "component_contrasts": null,
+    "causal_claim_authorised": false,
+    "status": "incomplete_cells"
+  },
+  "four_cell_days": {
+    "cell_counts": {
+      "00": 1,
+      "01": 1,
+      "10": 1,
+      "11": 1
+    },
+    "cell_missing_outcomes": {
+      "00": 0,
+      "01": 0,
+      "10": 0,
+      "11": 0
+    },
+    "cell_cost_means": {
+      "00": "10",
+      "01": "8",
+      "10": "9",
+      "11": "6"
+    },
+    "joint_cost_reduction": "4",
+    "component_contrasts": {
+      "ai_without_pr_policy": "1",
+      "ai_with_pr_policy": "2",
+      "pr_policy_without_ai": "2",
+      "pr_policy_with_ai": "3",
+      "interaction_on_cost_reduction_scale": "1",
+      "ai_equal_weight_contrast": "3/2",
+      "pr_equal_weight_contrast": "5/2"
+    },
+    "causal_claim_authorised": false,
+    "status": "descriptive_only"
+  },
+  "portfolio_roi": null
+}

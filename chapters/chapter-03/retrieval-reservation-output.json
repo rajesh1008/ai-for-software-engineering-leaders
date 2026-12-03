@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "model_calls": 0,
+  "ranking": {
+    "precision": 0.3333333333333333,
+    "recall": 0.5,
+    "no_gold": false,
+    "returned": 3
+  },
+  "no_gold": {
+    "precision": 0.0,
+    "recall": null,
+    "no_gold": true,
+    "returned": 1
+  },
+  "context_status": "ready",
+  "context_sha256": "5dfc73842063b6ddede95dccf0fbe8585fbc8c11fe2447b934b1d86b6fd45f71",
+  "reservation": [
+    "reserved",
+    "budget exhausted",
+    "historical"
+  ]
+}

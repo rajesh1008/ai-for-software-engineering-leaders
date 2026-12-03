@@ -1,0 +1,29 @@
+{
+  "revision": "v1",
+  "all": {
+    "registered": 12,
+    "confirmed": 6,
+    "refuted": 2,
+    "unresolved": 4,
+    "lower": "1/2",
+    "upper": "5/6"
+  },
+  "segments": {
+    "service-desk": {
+      "registered": 8,
+      "confirmed": 5,
+      "refuted": 2,
+      "unresolved": 1,
+      "lower": "5/8",
+      "upper": "3/4"
+    },
+    "field-operations": {
+      "registered": 4,
+      "confirmed": 1,
+      "refuted": 0,
+      "unresolved": 3,
+      "lower": "1/4",
+      "upper": "1"
+    }
+  }
+}
